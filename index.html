@@ -1,0 +1,183 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PANKRATION REFEREE</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#eef2f8;color:#142747;font:17px system-ui}
+header{background:#123b80;color:white;padding:25px;border-bottom:6px solid #d52232}
+main{max-width:680px;margin:auto;padding:16px}
+button{display:block;width:100%;padding:16px;margin:12px 0;border:1px solid #ccd5e4;border-radius:12px;background:white;color:#123b80;font:inherit;text-align:left;cursor:pointer;min-height:54px}
+button.primary{background:#123b80;color:white}
+button.red{background:#d52232;color:white}
+section{background:white;border-radius:16px;padding:20px;margin:12px 0}
+small{color:#53647b}
+h1{font-size:24px;margin:0}
+h2{font-size:21px}
+a{color:#123b80}
+.good{background:#e2f5e9;color:#17632e}
+.bad{background:#ffe5e5;color:#a21c29}
+progress{width:100%;accent-color:#123b80}
+footer{text-align:center;padding:20px;font-size:12px;color:#53647b}
+</style>
+</head>
+<body>
+<header>
+<h1>PANKRATION REFEREE</h1>
+Школа спортивных судей
+</header>
+<main id="app"></main>
+<footer>Федерация панкратиона Свердловской области<br>Пилотная версия 1.0</footer>
+<script>
+const bank=[
+['Экипировка','Какой минимальный вес перчаток в традиционном панкратионе?','4 унции','6 унций','8 унций','4'],
+['Экипировка','Какой минимальный вес перчаток в классическом панкратионе?','6 унций','4 унции','10 унций','4'],
+['Экипировка','Сколько времени даётся на исправление неисправной экипировки?','До 2 минут','До 5 минут','30 секунд','4'],
+['Экипировка','Спортсмен не устранил неисправность экипировки за отведённое время. Решение?','Поражение','Устное замечание','Продолжение поединка','4'],
+['Допуск','В какой дисциплине могут выступать спортсмены 14–15 лет?','Только традиционной','В обеих','Только классической','7'],
+['Допуск','Что дополнительно необходимо спортсмену 16–17 лет для допуска к классическому панкратиону?','Письменное разрешение родителей','Устное согласие тренера','Ничего','7'],
+['Допуск','Спортсмен пришёл на поединок без секунданта. Допуск?','Не допускается','Допускается','На усмотрение спортсмена','8'],
+['Судейство','Спортсмен просит остановить поединок во время атаки соперника. Решение по статье 8?','Отказ от продолжения и поражение','Обычный тайм-аут','Предупреждение сопернику','8'],
+['Судейство','Может ли секундант попросить остановить поединок при угрозе здоровью своего спортсмена?','Да','Нет','Только после окончания поединка','9'],
+['Взвешивание','Допускается ли превышение установленного веса при взвешивании?','Нет','До 500 г','До 100 г','14'],
+['Взвешивание','Спортсмен не взвесился в установленное время. Что происходит?','Выбывает из соревнований','Получает предупреждение','Переводится в другую категорию','14'],
+['Судейство','Какова обязанность судьи в отношении спортсменов?','Защищать их жизнь и здоровье','Поддерживать хозяев соревнований','Не объяснять свои решения','17'],
+['Судейство','Как должен судить спортивный судья?','Объективно и беспристрастно','По просьбе тренеров','С преимуществом для титулованного спортсмена','17'],
+['Организация','Сколько третьих мест предусмотрено по общей системе?','Два','Одно','Три','10'],
+['Организация','При каком числе участников применяется круговая система?','Менее четырёх','Более восьми','Всегда','10']
+];
+const app=document.getElementById('app');
+const source='https://ruspankration.ru/files/Pravila_pankrationa.pdf';
+let mode,qs,i,answers,deadline,timer,finished;
+function shuffle(a){
+a=[...a];
+for(let j=a.length-1;j>0;j--){
+let k=Math.floor(Math.random()*(j+1));
+[a[j],a[k]]=[a[k],a[j]];
+}
+return a;
+}
+function home(){
+clearInterval(timer);
+app.innerHTML=`
+<section>
+<h2>Главное меню</h2>
+<button onclick="study()">Изучение правил</button>
+<button class="primary" onclick="start(false)">Тренировочный тест</button>
+<button class="red" onclick="start(true)">Пройти экзамен</button>
+<button onclick="historyView()">Мои результаты</button>
+</section>
+<section>
+<b>Условия экзамена</b>
+<p>10 случайных вопросов</p>
+<p>10 минут на выполнение</p>
+<p>Проходной балл: 90%</p>
+<small>Учебная версия. Не является официальным допуском к судейству.</small>
+</section>`;
+}
+function study(){
+app.innerHTML=`
+<section>
+<h2>Правила соревнований</h2>
+<p><a href="${source}" target="_blank" rel="noopener">Открыть правила панкратиона (PDF)</a></p>
+${bank.map(q=>`<p><b>${q[1]}</b><br>${q[2]}<br><small>Статья ${q[5]}</small></p>`).join('')}
+</section>
+<button onclick="home()">Главное меню</button>`;
+}
+function start(exam){
+clearInterval(timer);
+mode=exam;
+finished=false;
+qs=shuffle(bank).slice(0,10).map(q=>({q,opts:shuffle(q.slice(2,5))}));
+i=0;
+answers=[];
+deadline=Date.now()+600000;
+render();
+if(mode)timer=setInterval(()=>{
+let s=Math.max(0,Math.ceil((deadline-Date.now())/1000));
+if(!s){finish();return}
+let el=document.getElementById('clock');
+if(el)el.textContent=Math.floor(s/60)+':'+String(s%60).padStart(2,'0');
+},250);
+}
+function render(){
+let {q,opts}=qs[i];
+app.innerHTML=`
+<section>
+<small>${mode?'Экзамен':'Тренировка'} · Вопрос ${i+1} из 10</small>
+<p id="clock" style="color:#d52232;font-weight:bold"></p>
+<progress value="${i+1}" max="10"></progress>
+<p><small>${q[0]}</small></p>
+<h2>${q[1]}</h2>
+${opts.map((o,j)=>`<button onclick="pick(${j})">${o}</button>`).join('')}
+<div id="feedback"></div>
+</section>
+<button onclick="if(confirm('Прервать тест?'))home()">Выйти</button>`;
+window.scrollTo(0,0);
+}
+function pick(j){
+if(finished||answers.length>i)return;
+if(mode&&Date.now()>=deadline){finish();return}
+let {q,opts}=qs[i];
+answers.push(opts[j]);
+if(mode){next();return}
+document.querySelectorAll('section button').forEach((b,k)=>{
+b.disabled=true;
+if(opts[k]===q[2])b.className='good';
+else if(k===j)b.className='bad';
+});
+document.getElementById('feedback').innerHTML=`
+<p><b>${opts[j]===q[2]?'Правильно!':'Неправильно'}</b></p>
+<p>Правильный ответ: ${q[2]}</p>
+<small>Статья ${q[5]}</small>
+<button class="primary" onclick="next()">Далее</button>`;
+}
+function next(){
+if(finished||answers.length!==i+1)return;
+i++;
+if(i===10)finish();
+else render();
+}
+function finish(){
+if(finished)return;
+finished=true;
+clearInterval(timer);
+let score=qs.filter((x,k)=>answers[k]===x.q[2]).length;
+try{
+let h=JSON.parse(localStorage.getItem('pr-history')||'[]');
+h.unshift({date:new Date().toLocaleString('ru-RU'),mode:mode?'Экзамен':'Тренировка',score});
+localStorage.setItem('pr-history',JSON.stringify(h));
+}catch(e){}
+app.innerHTML=`
+<section>
+<h2>Результат тестирования</h2>
+<div style="font-size:48px;text-align:center;color:${score>=9?'#17632e':'#d52232'}">${score*10}%</div>
+<h2 style="text-align:center">${score>=9?'Тест пройден':'Тест не пройден'}</h2>
+<p>Правильных ответов: ${score} из 10</p>
+<p>Ошибок: ${10-score}</p>
+<p>Проходной балл: 9 из 10</p>
+<h3>Разбор ошибок</h3>
+${qs.map((x,k)=>answers[k]===x.q[2]?'':`<p><b>${x.q[1]}</b><br>Ваш ответ: ${answers[k]||'Нет ответа'}<br>Правильный: ${x.q[2]}<br><small>Статья ${x.q[5]}</small></p><hr>`).join('')||'Ошибок нет.'}
+</section>
+<button class="primary" onclick="start(mode)">Пройти ещё раз</button>
+<button onclick="home()">Главное меню</button>`;
+window.scrollTo(0,0);
+}
+function historyView(){
+let h=[];
+try{h=JSON.parse(localStorage.getItem('pr-history')||'[]')}catch(e){}
+app.innerHTML=`
+<section>
+<h2>Мои результаты</h2>
+${h.map(x=>`<p>${x.date}<br>${x.mode} · <b>${x.score}/10</b></p><hr>`).join('')||'Пока нет результатов.'}
+<small>Результаты сохраняются в браузере этого телефона.</small>
+</section>
+<button onclick="home()">Главное меню</button>`;
+}
+home();
+</script>
+</body>
+</html>
