@@ -1,0 +1,8 @@
+{
+  "date": "2026-12-05",
+  "change": "Role-aware question selection for secondants",
+  "focus_questions": 28,
+  "secondant_exam": "7 role-focused + 3 shared per 10 questions",
+  "referee": "original referee and shared pool",
+  "limitations": "Topic-filtered sessions and error recovery retain their respective pool logic; question accuracy still pending official rule verification."
+}

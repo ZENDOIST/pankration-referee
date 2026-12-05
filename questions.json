@@ -26,7 +26,8 @@
     "grouping_level": "temporary_article_level",
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "shared"
   },
   {
     "id": "R003",
@@ -55,7 +56,8 @@
     "grouping_level": "temporary_article_level",
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "shared"
   },
   {
     "id": "R004",
@@ -84,7 +86,8 @@
     "grouping_level": "temporary_article_level",
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "shared"
   },
   {
     "id": "R006",
@@ -113,7 +116,8 @@
     "grouping_level": "temporary_article_level",
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "shared"
   },
   {
     "id": "R007",
@@ -142,7 +146,8 @@
     "grouping_level": "temporary_article_level",
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "shared"
   },
   {
     "id": "R008",
@@ -171,7 +176,8 @@
     "grouping_level": "temporary_article_level",
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "shared"
   },
   {
     "id": "R012",
@@ -200,7 +206,8 @@
     "grouping_level": "temporary_article_level",
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "shared"
   },
   {
     "id": "R014",
@@ -229,7 +236,8 @@
     "grouping_level": "temporary_article_level",
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "referee_focus"
   },
   {
     "id": "R015",
@@ -258,7 +266,8 @@
     "grouping_level": "temporary_article_level",
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "referee_focus"
   },
   {
     "id": "R016",
@@ -287,7 +296,8 @@
     "grouping_level": "temporary_article_level",
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "shared"
   },
   {
     "id": "R021",
@@ -316,7 +326,8 @@
     "grouping_level": "temporary_article_level",
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "shared"
   },
   {
     "id": "R023",
@@ -345,7 +356,8 @@
     "grouping_level": "temporary_article_level",
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "shared"
   },
   {
     "id": "R025",
@@ -374,7 +386,8 @@
     "grouping_level": "temporary_article_level",
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "shared"
   },
   {
     "id": "R027",
@@ -403,7 +416,8 @@
     "grouping_level": "temporary_article_level",
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "shared"
   },
   {
     "id": "R028",
@@ -432,7 +446,8 @@
     "grouping_level": "temporary_article_level",
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "shared"
   },
   {
     "id": "R030",
@@ -461,7 +476,8 @@
     "grouping_level": "temporary_article_level",
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "shared"
   },
   {
     "id": "R034",
@@ -490,7 +506,8 @@
     "grouping_level": "temporary_article_level",
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "referee_focus"
   },
   {
     "id": "R039",
@@ -519,7 +536,8 @@
     "grouping_level": "temporary_article_level",
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "shared"
   },
   {
     "id": "R040",
@@ -548,7 +566,8 @@
     "grouping_level": "temporary_article_level",
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "shared"
   },
   {
     "id": "R045",
@@ -577,7 +596,8 @@
     "grouping_level": "temporary_article_level",
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "shared"
   },
   {
     "id": "R050",
@@ -606,7 +626,8 @@
     "grouping_level": "temporary_article_level",
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "shared"
   },
   {
     "id": "R052",
@@ -635,7 +656,8 @@
     "grouping_level": "temporary_article_level",
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "shared"
   },
   {
     "id": "R060",
@@ -664,7 +686,9 @@
     "grouping_level": "temporary_article_level",
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "shared",
+    "explanation": "За разрешённый бросок соперника из стойки без отрыва обеих ног соперника от ковра начисляется 1 балл (часть III, статья 21)."
   },
   {
     "id": "R062",
@@ -693,7 +717,8 @@
     "grouping_level": "temporary_article_level",
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "shared"
   },
   {
     "id": "R063",
@@ -722,7 +747,8 @@
     "grouping_level": "temporary_article_level",
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "shared"
   },
   {
     "id": "R068",
@@ -751,7 +777,8 @@
     "grouping_level": "temporary_article_level",
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "shared"
   },
   {
     "id": "B005",
@@ -780,7 +807,8 @@
     "grouping_level": "temporary_article_level",
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "shared"
   },
   {
     "id": "B007",
@@ -809,7 +837,8 @@
     "grouping_level": "temporary_article_level",
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "shared"
   },
   {
     "id": "B015",
@@ -838,7 +867,8 @@
     "grouping_level": "temporary_article_level",
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "shared"
   },
   {
     "id": "B017",
@@ -867,7 +897,8 @@
     "grouping_level": "temporary_article_level",
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "shared"
   },
   {
     "id": "B022",
@@ -896,7 +927,8 @@
     "grouping_level": "temporary_article_level",
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "shared"
   },
   {
     "id": "B023",
@@ -925,7 +957,8 @@
     "grouping_level": "temporary_article_level",
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "shared"
   },
   {
     "id": "C008",
@@ -954,7 +987,8 @@
     "grouping_level": "temporary_article_level",
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "shared"
   },
   {
     "id": "C013",
@@ -983,7 +1017,8 @@
     "grouping_level": "temporary_article_level",
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "shared"
   },
   {
     "id": "N001",
@@ -1012,7 +1047,8 @@
     "grouping_level": "temporary_article_level",
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "shared"
   },
   {
     "id": "N002",
@@ -1041,7 +1077,8 @@
     "grouping_level": "temporary_article_level",
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "shared"
   },
   {
     "id": "N003",
@@ -1070,7 +1107,8 @@
     "grouping_level": "temporary_article_level",
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "shared"
   },
   {
     "id": "N004",
@@ -1099,7 +1137,8 @@
     "grouping_level": "temporary_article_level",
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "shared"
   },
   {
     "id": "N005",
@@ -1128,7 +1167,8 @@
     "grouping_level": "temporary_article_level",
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "shared"
   },
   {
     "id": "N007",
@@ -1157,7 +1197,8 @@
     "grouping_level": "temporary_article_level",
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "shared"
   },
   {
     "id": "N008",
@@ -1186,7 +1227,8 @@
     "grouping_level": "temporary_article_level",
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "shared"
   },
   {
     "id": "N010",
@@ -1215,7 +1257,8 @@
     "grouping_level": "temporary_article_level",
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "shared"
   },
   {
     "id": "N016",
@@ -1244,7 +1287,8 @@
     "grouping_level": "temporary_article_level",
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "shared"
   },
   {
     "id": "N021",
@@ -1273,7 +1317,8 @@
     "grouping_level": "temporary_article_level",
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "shared"
   },
   {
     "id": "N022",
@@ -1302,7 +1347,8 @@
     "grouping_level": "temporary_article_level",
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "shared"
   },
   {
     "id": "N024",
@@ -1331,7 +1377,8 @@
     "grouping_level": "temporary_article_level",
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "shared"
   },
   {
     "id": "N025",
@@ -1360,7 +1407,8 @@
     "grouping_level": "temporary_article_level",
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "shared"
   },
   {
     "id": "P001",
@@ -1389,7 +1437,8 @@
     "grouping_level": "temporary_article_level",
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "shared"
   },
   {
     "id": "P003",
@@ -1418,7 +1467,8 @@
     "grouping_level": "temporary_article_level",
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "shared"
   },
   {
     "id": "P004",
@@ -1447,7 +1497,8 @@
     "grouping_level": "temporary_article_level",
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "shared"
   },
   {
     "id": "P007",
@@ -1476,7 +1527,8 @@
     "grouping_level": "temporary_article_level",
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "shared"
   },
   {
     "id": "P008",
@@ -1505,7 +1557,8 @@
     "grouping_level": "temporary_article_level",
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "shared"
   },
   {
     "id": "P010",
@@ -1534,7 +1587,8 @@
     "grouping_level": "temporary_article_level",
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "shared"
   },
   {
     "id": "P011",
@@ -1563,7 +1617,8 @@
     "grouping_level": "temporary_article_level",
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "shared"
   },
   {
     "id": "P014",
@@ -1592,7 +1647,8 @@
     "grouping_level": "temporary_article_level",
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "shared"
   },
   {
     "id": "P015",
@@ -1621,7 +1677,8 @@
     "grouping_level": "temporary_article_level",
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "shared"
   },
   {
     "id": "P017",
@@ -1650,7 +1707,8 @@
     "grouping_level": "temporary_article_level",
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "shared"
   },
   {
     "id": "P018",
@@ -1679,7 +1737,8 @@
     "grouping_level": "temporary_article_level",
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "shared"
   },
   {
     "id": "P019",
@@ -1708,7 +1767,8 @@
     "grouping_level": "temporary_article_level",
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "shared"
   },
   {
     "id": "P020",
@@ -1737,7 +1797,8 @@
     "grouping_level": "temporary_article_level",
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "shared"
   },
   {
     "id": "P021",
@@ -1766,7 +1827,8 @@
     "grouping_level": "temporary_article_level",
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "shared"
   },
   {
     "id": "P022",
@@ -1795,7 +1857,8 @@
     "grouping_level": "temporary_article_level",
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "shared"
   },
   {
     "id": "P023",
@@ -1824,7 +1887,8 @@
     "grouping_level": "temporary_article_level",
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "shared"
   },
   {
     "id": "P024",
@@ -1853,7 +1917,8 @@
     "grouping_level": "temporary_article_level",
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "shared"
   },
   {
     "id": "P025",
@@ -1882,7 +1947,8 @@
     "grouping_level": "temporary_article_level",
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "shared"
   },
   {
     "id": "P026",
@@ -1911,7 +1977,8 @@
     "grouping_level": "temporary_article_level",
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "shared"
   },
   {
     "id": "P027",
@@ -1940,7 +2007,8 @@
     "grouping_level": "temporary_article_level",
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "shared"
   },
   {
     "id": "J002",
@@ -1969,7 +2037,8 @@
     "grouping_level": "temporary_article_level",
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "shared"
   },
   {
     "id": "J003",
@@ -1998,7 +2067,8 @@
     "grouping_level": "temporary_article_level",
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "shared"
   },
   {
     "id": "J005",
@@ -2027,7 +2097,8 @@
     "grouping_level": "temporary_article_level",
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "shared"
   },
   {
     "id": "J006",
@@ -2056,7 +2127,8 @@
     "grouping_level": "temporary_article_level",
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "shared"
   },
   {
     "id": "J007",
@@ -2085,7 +2157,8 @@
     "grouping_level": "temporary_article_level",
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "shared"
   },
   {
     "id": "J010",
@@ -2114,7 +2187,8 @@
     "grouping_level": "temporary_article_level",
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "second_focus"
   },
   {
     "id": "J014",
@@ -2143,7 +2217,8 @@
     "grouping_level": "temporary_article_level",
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "shared"
   },
   {
     "id": "J019",
@@ -2172,7 +2247,8 @@
     "grouping_level": "temporary_article_level",
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "shared"
   },
   {
     "id": "J022",
@@ -2201,7 +2277,8 @@
     "grouping_level": "temporary_article_level",
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "shared"
   },
   {
     "id": "J026",
@@ -2230,7 +2307,8 @@
     "grouping_level": "temporary_article_level",
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "shared"
   },
   {
     "id": "J027",
@@ -2259,7 +2337,8 @@
     "grouping_level": "temporary_article_level",
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "shared"
   },
   {
     "id": "S001",
@@ -2288,7 +2367,8 @@
     "grouping_level": "temporary_article_level",
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "shared"
   },
   {
     "id": "S002",
@@ -2317,7 +2397,8 @@
     "grouping_level": "temporary_article_level",
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "shared"
   },
   {
     "id": "S003",
@@ -2346,7 +2427,8 @@
     "grouping_level": "temporary_article_level",
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "shared"
   },
   {
     "id": "S004",
@@ -2375,7 +2457,8 @@
     "grouping_level": "temporary_article_level",
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "shared"
   },
   {
     "id": "S005",
@@ -2404,7 +2487,8 @@
     "grouping_level": "temporary_article_level",
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "shared"
   },
   {
     "id": "S008",
@@ -2433,7 +2517,8 @@
     "grouping_level": "temporary_article_level",
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "shared"
   },
   {
     "id": "S009",
@@ -2462,7 +2547,8 @@
     "grouping_level": "temporary_article_level",
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "shared"
   },
   {
     "id": "S016",
@@ -2491,7 +2577,8 @@
     "grouping_level": "temporary_article_level",
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "shared"
   },
   {
     "id": "S019",
@@ -2520,7 +2607,8 @@
     "grouping_level": "temporary_article_level",
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "shared"
   },
   {
     "id": "S021",
@@ -2549,7 +2637,8 @@
     "grouping_level": "temporary_article_level",
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "shared"
   },
   {
     "id": "S022",
@@ -2578,7 +2667,8 @@
     "grouping_level": "temporary_article_level",
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "shared"
   },
   {
     "id": "S031",
@@ -2607,7 +2697,8 @@
     "grouping_level": "temporary_article_level",
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "shared"
   },
   {
     "id": "S032",
@@ -2636,7 +2727,8 @@
     "grouping_level": "temporary_article_level",
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "shared"
   },
   {
     "id": "S035",
@@ -2665,7 +2757,8 @@
     "grouping_level": "temporary_article_level",
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "shared"
   },
   {
     "id": "S036",
@@ -2694,7 +2787,8 @@
     "grouping_level": "temporary_article_level",
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "shared"
   },
   {
     "id": "S039",
@@ -2723,7 +2817,8 @@
     "grouping_level": "temporary_article_level",
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "shared"
   },
   {
     "id": "S041",
@@ -2752,7 +2847,8 @@
     "grouping_level": "temporary_article_level",
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "shared"
   },
   {
     "id": "S043",
@@ -2781,7 +2877,8 @@
     "grouping_level": "temporary_article_level",
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "shared"
   },
   {
     "id": "S044",
@@ -2810,7 +2907,8 @@
     "grouping_level": "temporary_article_level",
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "shared"
   },
   {
     "id": "S046",
@@ -2839,7 +2937,8 @@
     "grouping_level": "temporary_article_level",
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "shared"
   },
   {
     "id": "S048",
@@ -2868,7 +2967,8 @@
     "grouping_level": "temporary_article_level",
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "shared"
   },
   {
     "id": "S049",
@@ -2897,7 +2997,8 @@
     "grouping_level": "temporary_article_level",
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "shared"
   },
   {
     "id": "S050",
@@ -2926,7 +3027,8 @@
     "grouping_level": "temporary_article_level",
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "shared"
   },
   {
     "id": "T004",
@@ -2955,7 +3057,8 @@
     "grouping_level": "temporary_article_level",
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "shared"
   },
   {
     "id": "T005",
@@ -2984,7 +3087,8 @@
     "grouping_level": "temporary_article_level",
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "second_focus"
   },
   {
     "id": "T006",
@@ -3013,7 +3117,8 @@
     "grouping_level": "temporary_article_level",
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "second_focus"
   },
   {
     "id": "T009",
@@ -3042,7 +3147,8 @@
     "grouping_level": "temporary_article_level",
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "shared"
   },
   {
     "id": "T011",
@@ -3071,7 +3177,8 @@
     "grouping_level": "temporary_article_level",
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "second_focus"
   },
   {
     "id": "T012",
@@ -3100,7 +3207,8 @@
     "grouping_level": "temporary_article_level",
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "second_focus"
   },
   {
     "id": "T013",
@@ -3129,7 +3237,8 @@
     "grouping_level": "temporary_article_level",
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "second_focus"
   },
   {
     "id": "T015",
@@ -3158,7 +3267,8 @@
     "grouping_level": "temporary_article_level",
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "second_focus"
   },
   {
     "id": "T022",
@@ -3187,7 +3297,8 @@
     "grouping_level": "temporary_article_level",
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "second_focus"
   },
   {
     "id": "NEW021_01",
@@ -3218,7 +3329,8 @@
     "grouping_level": "temporary_article_level",
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "referee_focus"
   },
   {
     "id": "NEW021_02",
@@ -3249,7 +3361,8 @@
     "grouping_level": "temporary_article_level",
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "referee_focus"
   },
   {
     "id": "NEW021_03",
@@ -3280,7 +3393,8 @@
     "grouping_level": "temporary_article_level",
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "referee_focus"
   },
   {
     "id": "NEW021_04",
@@ -3311,7 +3425,8 @@
     "grouping_level": "temporary_article_level",
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "referee_focus"
   },
   {
     "id": "NEW021_05",
@@ -3342,7 +3457,8 @@
     "grouping_level": "temporary_article_level",
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "referee_focus"
   },
   {
     "id": "NEW021_09",
@@ -3373,7 +3489,8 @@
     "grouping_level": "temporary_article_level",
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "referee_focus"
   },
   {
     "id": "N021_07",
@@ -3401,7 +3518,8 @@
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
     "bank_group": "baseline",
-    "article": 0
+    "article": 0,
+    "role_track": "referee_focus"
   },
   {
     "id": "N021_08",
@@ -3429,7 +3547,8 @@
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
     "bank_group": "baseline",
-    "article": 0
+    "article": 0,
+    "role_track": "referee_focus"
   },
   {
     "id": "N021_09",
@@ -3457,7 +3576,8 @@
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
     "bank_group": "baseline",
-    "article": 0
+    "article": 0,
+    "role_track": "referee_focus"
   },
   {
     "id": "N021_10",
@@ -3485,7 +3605,8 @@
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
     "bank_group": "baseline",
-    "article": 0
+    "article": 0,
+    "role_track": "referee_focus"
   },
   {
     "id": "N021_11",
@@ -3513,7 +3634,8 @@
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
     "bank_group": "baseline",
-    "article": 0
+    "article": 0,
+    "role_track": "referee_focus"
   },
   {
     "id": "N021_12",
@@ -3541,7 +3663,8 @@
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
     "bank_group": "baseline",
-    "article": 0
+    "article": 0,
+    "role_track": "referee_focus"
   },
   {
     "id": "N021_13",
@@ -3569,7 +3692,8 @@
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
     "bank_group": "baseline",
-    "article": 0
+    "article": 0,
+    "role_track": "referee_focus"
   },
   {
     "id": "N021_14",
@@ -3597,7 +3721,8 @@
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
     "bank_group": "baseline",
-    "article": 0
+    "article": 0,
+    "role_track": "referee_focus"
   },
   {
     "id": "N021_15",
@@ -3625,7 +3750,8 @@
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
     "bank_group": "baseline",
-    "article": 0
+    "article": 0,
+    "role_track": "referee_focus"
   },
   {
     "id": "N021_16",
@@ -3653,7 +3779,8 @@
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
     "bank_group": "baseline",
-    "article": 0
+    "article": 0,
+    "role_track": "referee_focus"
   },
   {
     "id": "N021_17",
@@ -3681,7 +3808,8 @@
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
     "bank_group": "baseline",
-    "article": 0
+    "article": 0,
+    "role_track": "referee_focus"
   },
   {
     "id": "P20-001",
@@ -3712,7 +3840,8 @@
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
     "bank_group": "baseline",
-    "article": 0
+    "article": 0,
+    "role_track": "referee_focus"
   },
   {
     "id": "P20-002",
@@ -3743,7 +3872,8 @@
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
     "bank_group": "baseline",
-    "article": 0
+    "article": 0,
+    "role_track": "referee_focus"
   },
   {
     "id": "P20-003",
@@ -3774,7 +3904,8 @@
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
     "bank_group": "baseline",
-    "article": 0
+    "article": 0,
+    "role_track": "referee_focus"
   },
   {
     "id": "P20-004",
@@ -3805,7 +3936,8 @@
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
     "bank_group": "baseline",
-    "article": 0
+    "article": 0,
+    "role_track": "referee_focus"
   },
   {
     "id": "P20-005",
@@ -3836,7 +3968,8 @@
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
     "bank_group": "baseline",
-    "article": 0
+    "article": 0,
+    "role_track": "referee_focus"
   },
   {
     "id": "P20-006",
@@ -3867,7 +4000,8 @@
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
     "bank_group": "baseline",
-    "article": 0
+    "article": 0,
+    "role_track": "referee_focus"
   },
   {
     "id": "P20-007",
@@ -3898,7 +4032,8 @@
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
     "bank_group": "baseline",
-    "article": 0
+    "article": 0,
+    "role_track": "referee_focus"
   },
   {
     "id": "P20-008",
@@ -3929,7 +4064,8 @@
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
     "bank_group": "baseline",
-    "article": 0
+    "article": 0,
+    "role_track": "referee_focus"
   },
   {
     "id": "P20-009",
@@ -3960,7 +4096,8 @@
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
     "bank_group": "baseline",
-    "article": 0
+    "article": 0,
+    "role_track": "referee_focus"
   },
   {
     "id": "P20-010",
@@ -3991,7 +4128,8 @@
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
     "bank_group": "baseline",
-    "article": 0
+    "article": 0,
+    "role_track": "referee_focus"
   },
   {
     "id": "P20-011",
@@ -4022,7 +4160,8 @@
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
     "bank_group": "baseline",
-    "article": 0
+    "article": 0,
+    "role_track": "referee_focus"
   },
   {
     "id": "P20-012",
@@ -4053,7 +4192,8 @@
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
     "bank_group": "baseline",
-    "article": 0
+    "article": 0,
+    "role_track": "referee_focus"
   },
   {
     "id": "P20-013",
@@ -4084,7 +4224,8 @@
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
     "bank_group": "baseline",
-    "article": 0
+    "article": 0,
+    "role_track": "referee_focus"
   },
   {
     "id": "P20-014",
@@ -4115,7 +4256,8 @@
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
     "bank_group": "baseline",
-    "article": 0
+    "article": 0,
+    "role_track": "referee_focus"
   },
   {
     "id": "V22_01",
@@ -4153,7 +4295,8 @@
     "grouping_level": "temporary_article_level",
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "referee_focus"
   },
   {
     "id": "V22_02",
@@ -4191,7 +4334,8 @@
     "grouping_level": "temporary_article_level",
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "referee_focus"
   },
   {
     "id": "V22_03",
@@ -4229,7 +4373,8 @@
     "grouping_level": "temporary_article_level",
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "referee_focus"
   },
   {
     "id": "V22_04",
@@ -4267,7 +4412,8 @@
     "grouping_level": "temporary_article_level",
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "referee_focus"
   },
   {
     "id": "V22_06",
@@ -4305,7 +4451,8 @@
     "grouping_level": "temporary_article_level",
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "referee_focus"
   },
   {
     "id": "V22_07",
@@ -4343,7 +4490,8 @@
     "grouping_level": "temporary_article_level",
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "referee_focus"
   },
   {
     "id": "V23_01",
@@ -4381,7 +4529,8 @@
     "grouping_level": "temporary_article_level",
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "referee_focus"
   },
   {
     "id": "V23_02",
@@ -4419,7 +4568,8 @@
     "grouping_level": "temporary_article_level",
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "referee_focus"
   },
   {
     "id": "V23_05",
@@ -4457,7 +4607,8 @@
     "grouping_level": "temporary_article_level",
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "referee_focus"
   },
   {
     "id": "V23_06",
@@ -4495,7 +4646,8 @@
     "grouping_level": "temporary_article_level",
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "referee_focus"
   },
   {
     "id": "NEW29_01",
@@ -4526,7 +4678,8 @@
     "grouping_level": "temporary_article_level",
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "referee_focus"
   },
   {
     "id": "NEW29_02",
@@ -4557,7 +4710,8 @@
     "grouping_level": "temporary_article_level",
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "referee_focus"
   },
   {
     "id": "NEW29_03",
@@ -4588,7 +4742,8 @@
     "grouping_level": "temporary_article_level",
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "referee_focus"
   },
   {
     "id": "NEW29_04",
@@ -4619,7 +4774,8 @@
     "grouping_level": "temporary_article_level",
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "referee_focus"
   },
   {
     "id": "NEW29_05",
@@ -4650,7 +4806,8 @@
     "grouping_level": "temporary_article_level",
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "referee_focus"
   },
   {
     "id": "NEW29_06",
@@ -4681,7 +4838,8 @@
     "grouping_level": "temporary_article_level",
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "referee_focus"
   },
   {
     "id": "NEW29_07",
@@ -4712,7 +4870,8 @@
     "grouping_level": "temporary_article_level",
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "referee_focus"
   },
   {
     "id": "NEW29_08",
@@ -4743,7 +4902,8 @@
     "grouping_level": "temporary_article_level",
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "referee_focus"
   },
   {
     "id": "B30_01",
@@ -4774,7 +4934,8 @@
     "grouping_level": "temporary_article_level",
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "referee_focus"
   },
   {
     "id": "B30_02",
@@ -4805,7 +4966,8 @@
     "grouping_level": "temporary_article_level",
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "referee_focus"
   },
   {
     "id": "B30_03",
@@ -4836,7 +4998,8 @@
     "grouping_level": "temporary_article_level",
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "referee_focus"
   },
   {
     "id": "B30_04",
@@ -4867,7 +5030,8 @@
     "grouping_level": "temporary_article_level",
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "referee_focus"
   },
   {
     "id": "B30_05",
@@ -4898,7 +5062,8 @@
     "grouping_level": "temporary_article_level",
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "referee_focus"
   },
   {
     "id": "B30_06",
@@ -4929,7 +5094,8 @@
     "grouping_level": "temporary_article_level",
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "referee_focus"
   },
   {
     "id": "B31_01",
@@ -4960,7 +5126,8 @@
     "grouping_level": "temporary_article_level",
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "referee_focus"
   },
   {
     "id": "B31_02",
@@ -4991,7 +5158,8 @@
     "grouping_level": "temporary_article_level",
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "referee_focus"
   },
   {
     "id": "B31_03",
@@ -5022,7 +5190,8 @@
     "grouping_level": "temporary_article_level",
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "referee_focus"
   },
   {
     "id": "B31_04",
@@ -5053,7 +5222,8 @@
     "grouping_level": "temporary_article_level",
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "referee_focus"
   },
   {
     "id": "B31_05",
@@ -5084,7 +5254,8 @@
     "grouping_level": "temporary_article_level",
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "referee_focus"
   },
   {
     "id": "B32_01",
@@ -5115,7 +5286,8 @@
     "grouping_level": "temporary_article_level",
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "referee_focus"
   },
   {
     "id": "B32_02",
@@ -5146,7 +5318,8 @@
     "grouping_level": "temporary_article_level",
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "referee_focus"
   },
   {
     "id": "B33_01",
@@ -5177,7 +5350,8 @@
     "grouping_level": "temporary_article_level",
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "referee_focus"
   },
   {
     "id": "B34_01",
@@ -5208,7 +5382,8 @@
     "grouping_level": "temporary_article_level",
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "referee_focus"
   },
   {
     "id": "N37_01",
@@ -5239,7 +5414,8 @@
     "grouping_level": "temporary_article_level",
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "second_focus"
   },
   {
     "id": "N37_04",
@@ -5270,7 +5446,8 @@
     "grouping_level": "temporary_article_level",
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "second_focus"
   },
   {
     "id": "N37_06",
@@ -5301,7 +5478,8 @@
     "grouping_level": "temporary_article_level",
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "second_focus"
   },
   {
     "id": "N37_07",
@@ -5332,7 +5510,8 @@
     "grouping_level": "temporary_article_level",
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "second_focus"
   },
   {
     "id": "N37_08",
@@ -5363,7 +5542,8 @@
     "grouping_level": "temporary_article_level",
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "second_focus"
   },
   {
     "id": "N37_09",
@@ -5394,7 +5574,8 @@
     "grouping_level": "temporary_article_level",
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "second_focus"
   },
   {
     "id": "N36_01",
@@ -5425,7 +5606,8 @@
     "grouping_level": "temporary_article_level",
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "shared"
   },
   {
     "id": "N36_02",
@@ -5456,7 +5638,8 @@
     "grouping_level": "temporary_article_level",
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "shared"
   },
   {
     "id": "P21-NEW-001",
@@ -5484,7 +5667,8 @@
     "max_text_similarity_to_182": 0.626,
     "_origin": "PANKRATION_partIII_11_practical_article21_candidates.json",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "shared"
   },
   {
     "id": "P21-NEW-002",
@@ -5512,7 +5696,8 @@
     "max_text_similarity_to_182": 0.452,
     "_origin": "PANKRATION_partIII_11_practical_article21_candidates.json",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "shared"
   },
   {
     "id": "P21-NEW-003",
@@ -5540,7 +5725,8 @@
     "max_text_similarity_to_182": 0.662,
     "_origin": "PANKRATION_partIII_11_practical_article21_candidates.json",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "shared"
   },
   {
     "id": "P21-NEW-004",
@@ -5568,7 +5754,8 @@
     "max_text_similarity_to_182": 0.498,
     "_origin": "PANKRATION_partIII_11_practical_article21_candidates.json",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "shared"
   },
   {
     "id": "P21-NEW-005",
@@ -5596,7 +5783,8 @@
     "max_text_similarity_to_182": 0.56,
     "_origin": "PANKRATION_partIII_11_practical_article21_candidates.json",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "shared"
   },
   {
     "id": "P21-NEW-006",
@@ -5624,7 +5812,8 @@
     "max_text_similarity_to_182": 0.516,
     "_origin": "PANKRATION_partIII_11_practical_article21_candidates.json",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "shared"
   },
   {
     "id": "P21-NEW-007",
@@ -5652,7 +5841,8 @@
     "max_text_similarity_to_182": 0.493,
     "_origin": "PANKRATION_partIII_11_practical_article21_candidates.json",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "shared"
   },
   {
     "id": "P21-NEW-008",
@@ -5680,7 +5870,8 @@
     "max_text_similarity_to_182": 0.803,
     "_origin": "PANKRATION_partIII_11_practical_article21_candidates.json",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "shared"
   },
   {
     "id": "P21-NEW-009",
@@ -5708,7 +5899,8 @@
     "max_text_similarity_to_182": 0.475,
     "_origin": "PANKRATION_partIII_11_practical_article21_candidates.json",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "shared"
   },
   {
     "id": "P21-NEW-010",
@@ -5736,7 +5928,8 @@
     "max_text_similarity_to_182": 0.618,
     "_origin": "PANKRATION_partIII_11_practical_article21_candidates.json",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "shared"
   },
   {
     "id": "P21-NEW-011",
@@ -5764,7 +5957,8 @@
     "max_text_similarity_to_182": 0.864,
     "_origin": "PANKRATION_partIII_11_practical_article21_candidates.json",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "shared"
   },
   {
     "id": "P17_201",
@@ -5796,7 +5990,8 @@
     "_origin": "PANKRATION_partIII_10_prohibited_actions_page80.json",
     "selection_group": "article_17",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "referee_focus"
   },
   {
     "id": "P17_202",
@@ -5828,7 +6023,8 @@
     "_origin": "PANKRATION_partIII_10_prohibited_actions_page80.json",
     "selection_group": "article_17",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "referee_focus"
   },
   {
     "id": "P17_203",
@@ -5860,7 +6056,8 @@
     "_origin": "PANKRATION_partIII_10_prohibited_actions_page80.json",
     "selection_group": "article_17",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "referee_focus"
   },
   {
     "id": "P17_204",
@@ -5892,7 +6089,8 @@
     "_origin": "PANKRATION_partIII_10_prohibited_actions_page80.json",
     "selection_group": "article_17",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "referee_focus"
   },
   {
     "id": "P17_205",
@@ -5924,7 +6122,8 @@
     "_origin": "PANKRATION_partIII_10_prohibited_actions_page80.json",
     "selection_group": "article_17",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "referee_focus"
   },
   {
     "id": "P17_206",
@@ -5956,7 +6155,8 @@
     "_origin": "PANKRATION_partIII_10_prohibited_actions_page80.json",
     "selection_group": "article_17",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "referee_focus"
   },
   {
     "id": "P17_207",
@@ -5988,7 +6188,8 @@
     "_origin": "PANKRATION_partIII_10_prohibited_actions_page80.json",
     "selection_group": "article_17",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "referee_focus"
   },
   {
     "id": "P17_208",
@@ -6020,7 +6221,8 @@
     "_origin": "PANKRATION_partIII_10_prohibited_actions_page80.json",
     "selection_group": "article_17",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "referee_focus"
   },
   {
     "id": "P17_209",
@@ -6052,7 +6254,8 @@
     "_origin": "PANKRATION_partIII_10_prohibited_actions_page80.json",
     "selection_group": "article_17",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "referee_focus"
   },
   {
     "id": "P17_210",
@@ -6084,7 +6287,8 @@
     "_origin": "PANKRATION_partIII_10_prohibited_actions_page80.json",
     "selection_group": "article_17",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "referee_focus"
   },
   {
     "id": "P20N01",
@@ -6113,7 +6317,8 @@
     "_origin": "PANKRATION_partIII_article20_10_new_penalties.json",
     "selection_group": "article_20",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "referee_focus"
   },
   {
     "id": "P20N02",
@@ -6142,7 +6347,8 @@
     "_origin": "PANKRATION_partIII_article20_10_new_penalties.json",
     "selection_group": "article_20",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "referee_focus"
   },
   {
     "id": "P20N03",
@@ -6171,7 +6377,8 @@
     "_origin": "PANKRATION_partIII_article20_10_new_penalties.json",
     "selection_group": "article_20",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "referee_focus"
   },
   {
     "id": "P20N04",
@@ -6200,7 +6407,8 @@
     "_origin": "PANKRATION_partIII_article20_10_new_penalties.json",
     "selection_group": "article_20",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "referee_focus"
   },
   {
     "id": "P20N05",
@@ -6229,7 +6437,8 @@
     "_origin": "PANKRATION_partIII_article20_10_new_penalties.json",
     "selection_group": "article_20",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "referee_focus"
   },
   {
     "id": "P20N06",
@@ -6258,7 +6467,8 @@
     "_origin": "PANKRATION_partIII_article20_10_new_penalties.json",
     "selection_group": "article_20",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "referee_focus"
   },
   {
     "id": "P20N07",
@@ -6287,7 +6497,8 @@
     "_origin": "PANKRATION_partIII_article20_10_new_penalties.json",
     "selection_group": "article_20",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "referee_focus"
   },
   {
     "id": "P20N08",
@@ -6316,7 +6527,8 @@
     "_origin": "PANKRATION_partIII_article20_10_new_penalties.json",
     "selection_group": "article_20",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "referee_focus"
   },
   {
     "id": "P20N09",
@@ -6345,7 +6557,8 @@
     "_origin": "PANKRATION_partIII_article20_10_new_penalties.json",
     "selection_group": "article_20",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "referee_focus"
   },
   {
     "id": "P20N10",
@@ -6374,7 +6587,8 @@
     "_origin": "PANKRATION_partIII_article20_10_new_penalties.json",
     "selection_group": "article_20",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "referee_focus"
   },
   {
     "id": "NEW225_001",
@@ -6388,8 +6602,8 @@
       "Назначить дополнительное время",
       "Объявить чистую победу"
     ],
-    "correct_index": 1,
-    "answer": "Остановить встречу и объявить победу по явному преимуществу",
+    "correct_index": 0,
+    "answer": "Продолжить встречу до истечения времени",
     "source": {
       "document": "Приказ Минспорта России от 10.01.2025 № 6",
       "part": "III",
@@ -6400,8 +6614,9 @@
     "status": "candidate",
     "topic_group": "victory",
     "_origin": "PANKRATION_partIII_15_victory_injury_candidates.json",
-    "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "audit_status": "CORRECTED_THRESHOLD_12_SOURCE_RECHECK_REQUIRED",
+    "bank_group": "baseline",
+    "role_track": "shared"
   },
   {
     "id": "NEW225_002",
@@ -6428,7 +6643,8 @@
     "topic_group": "victory",
     "_origin": "PANKRATION_partIII_15_victory_injury_candidates.json",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "shared"
   },
   {
     "id": "NEW225_003",
@@ -6455,7 +6671,8 @@
     "topic_group": "victory",
     "_origin": "PANKRATION_partIII_15_victory_injury_candidates.json",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "shared"
   },
   {
     "id": "NEW225_004",
@@ -6482,7 +6699,8 @@
     "topic_group": "victory",
     "_origin": "PANKRATION_partIII_15_victory_injury_candidates.json",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "shared"
   },
   {
     "id": "NEW225_005",
@@ -6509,7 +6727,8 @@
     "topic_group": "victory",
     "_origin": "PANKRATION_partIII_15_victory_injury_candidates.json",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "shared"
   },
   {
     "id": "NEW225_006",
@@ -6536,7 +6755,8 @@
     "topic_group": "victory",
     "_origin": "PANKRATION_partIII_15_victory_injury_candidates.json",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "shared"
   },
   {
     "id": "NEW225_007",
@@ -6563,7 +6783,8 @@
     "topic_group": "victory",
     "_origin": "PANKRATION_partIII_15_victory_injury_candidates.json",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "shared"
   },
   {
     "id": "NEW225_008",
@@ -6590,7 +6811,8 @@
     "topic_group": "victory",
     "_origin": "PANKRATION_partIII_15_victory_injury_candidates.json",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "shared"
   },
   {
     "id": "NEW225_009",
@@ -6617,7 +6839,8 @@
     "topic_group": "victory",
     "_origin": "PANKRATION_partIII_15_victory_injury_candidates.json",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "second_focus"
   },
   {
     "id": "NEW225_010",
@@ -6644,7 +6867,8 @@
     "topic_group": "victory",
     "_origin": "PANKRATION_partIII_15_victory_injury_candidates.json",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "shared"
   },
   {
     "id": "NEW225_011",
@@ -6671,7 +6895,8 @@
     "topic_group": "injury",
     "_origin": "PANKRATION_partIII_15_victory_injury_candidates.json",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "second_focus"
   },
   {
     "id": "NEW225_012",
@@ -6698,7 +6923,8 @@
     "topic_group": "injury",
     "_origin": "PANKRATION_partIII_15_victory_injury_candidates.json",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "second_focus"
   },
   {
     "id": "NEW225_013",
@@ -6725,7 +6951,8 @@
     "topic_group": "injury",
     "_origin": "PANKRATION_partIII_15_victory_injury_candidates.json",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "second_focus"
   },
   {
     "id": "NEW225_014",
@@ -6752,7 +6979,8 @@
     "topic_group": "injury",
     "_origin": "PANKRATION_partIII_15_victory_injury_candidates.json",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "second_focus"
   },
   {
     "id": "NEW225_015",
@@ -6779,7 +7007,8 @@
     "topic_group": "injury",
     "_origin": "PANKRATION_partIII_15_victory_injury_candidates.json",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "second_focus"
   },
   {
     "id": "SLM01",
@@ -6806,7 +7035,8 @@
     "status": "candidate",
     "_origin": "PANKRATION_partIII_12_slam_throw_cases.json",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "referee_focus"
   },
   {
     "id": "SLM02",
@@ -6833,7 +7063,8 @@
     "status": "candidate",
     "_origin": "PANKRATION_partIII_12_slam_throw_cases.json",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "referee_focus"
   },
   {
     "id": "SLM03",
@@ -6860,7 +7091,8 @@
     "status": "candidate",
     "_origin": "PANKRATION_partIII_12_slam_throw_cases.json",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "referee_focus"
   },
   {
     "id": "SLM04",
@@ -6887,7 +7119,8 @@
     "status": "candidate",
     "_origin": "PANKRATION_partIII_12_slam_throw_cases.json",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "referee_focus"
   },
   {
     "id": "THR01",
@@ -6914,7 +7147,8 @@
     "status": "candidate",
     "_origin": "PANKRATION_partIII_12_slam_throw_cases.json",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "referee_focus"
   },
   {
     "id": "THR02",
@@ -6941,7 +7175,8 @@
     "status": "candidate",
     "_origin": "PANKRATION_partIII_12_slam_throw_cases.json",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "referee_focus"
   },
   {
     "id": "THR03",
@@ -6968,7 +7203,8 @@
     "status": "candidate",
     "_origin": "PANKRATION_partIII_12_slam_throw_cases.json",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "referee_focus"
   },
   {
     "id": "THR04",
@@ -6995,7 +7231,8 @@
     "status": "candidate",
     "_origin": "PANKRATION_partIII_12_slam_throw_cases.json",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "referee_focus"
   },
   {
     "id": "THR05",
@@ -7022,7 +7259,8 @@
     "status": "candidate",
     "_origin": "PANKRATION_partIII_12_slam_throw_cases.json",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "referee_focus"
   },
   {
     "id": "PEN01",
@@ -7049,7 +7287,8 @@
     "status": "candidate",
     "_origin": "PANKRATION_partIII_12_slam_throw_cases.json",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "referee_focus"
   },
   {
     "id": "PEN02",
@@ -7076,7 +7315,8 @@
     "status": "candidate",
     "_origin": "PANKRATION_partIII_12_slam_throw_cases.json",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "referee_focus"
   },
   {
     "id": "PEN03",
@@ -7103,7 +7343,8 @@
     "status": "candidate",
     "_origin": "PANKRATION_partIII_12_slam_throw_cases.json",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "referee_focus"
   },
   {
     "id": "DSP01",
@@ -7129,7 +7370,8 @@
     "status": "candidate",
     "_origin": "PANKRATION_partIII_9_disputed_cases_page79.json",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "referee_focus"
   },
   {
     "id": "DSP02",
@@ -7155,7 +7397,8 @@
     "status": "candidate",
     "_origin": "PANKRATION_partIII_9_disputed_cases_page79.json",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "referee_focus"
   },
   {
     "id": "DSP03",
@@ -7181,7 +7424,8 @@
     "status": "candidate",
     "_origin": "PANKRATION_partIII_9_disputed_cases_page79.json",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "referee_focus"
   },
   {
     "id": "DSP04",
@@ -7207,7 +7451,8 @@
     "status": "candidate",
     "_origin": "PANKRATION_partIII_9_disputed_cases_page79.json",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "referee_focus"
   },
   {
     "id": "DSP05",
@@ -7233,7 +7478,8 @@
     "status": "candidate",
     "_origin": "PANKRATION_partIII_9_disputed_cases_page79.json",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "referee_focus"
   },
   {
     "id": "DSP06",
@@ -7259,7 +7505,8 @@
     "status": "candidate",
     "_origin": "PANKRATION_partIII_9_disputed_cases_page79.json",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "referee_focus"
   },
   {
     "id": "DSP07",
@@ -7285,7 +7532,8 @@
     "status": "candidate",
     "_origin": "PANKRATION_partIII_9_disputed_cases_page79.json",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "referee_focus"
   },
   {
     "id": "DSP08",
@@ -7311,7 +7559,8 @@
     "status": "candidate",
     "_origin": "PANKRATION_partIII_9_disputed_cases_page79.json",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "referee_focus"
   },
   {
     "id": "DSP09",
@@ -7337,7 +7586,8 @@
     "status": "candidate",
     "_origin": "PANKRATION_partIII_9_disputed_cases_page79.json",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "referee_focus"
   },
   {
     "id": "SP001",
@@ -7364,7 +7614,8 @@
     "status": "candidate",
     "_origin": "PANKRATION_partIII_10_throw_slam_practical.json",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "referee_focus"
   },
   {
     "id": "SP002",
@@ -7391,7 +7642,8 @@
     "status": "candidate",
     "_origin": "PANKRATION_partIII_10_throw_slam_practical.json",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "referee_focus"
   },
   {
     "id": "SP003",
@@ -7418,7 +7670,8 @@
     "status": "candidate",
     "_origin": "PANKRATION_partIII_10_throw_slam_practical.json",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "referee_focus"
   },
   {
     "id": "SP004",
@@ -7445,7 +7698,8 @@
     "status": "candidate",
     "_origin": "PANKRATION_partIII_10_throw_slam_practical.json",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "referee_focus"
   },
   {
     "id": "SP005",
@@ -7472,7 +7726,8 @@
     "status": "candidate",
     "_origin": "PANKRATION_partIII_10_throw_slam_practical.json",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "referee_focus"
   },
   {
     "id": "SP006",
@@ -7499,7 +7754,8 @@
     "status": "candidate",
     "_origin": "PANKRATION_partIII_10_throw_slam_practical.json",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "referee_focus"
   },
   {
     "id": "SP007",
@@ -7526,7 +7782,8 @@
     "status": "candidate",
     "_origin": "PANKRATION_partIII_10_throw_slam_practical.json",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "referee_focus"
   },
   {
     "id": "SP008",
@@ -7553,7 +7810,8 @@
     "status": "candidate",
     "_origin": "PANKRATION_partIII_10_throw_slam_practical.json",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "referee_focus"
   },
   {
     "id": "SP009",
@@ -7580,7 +7838,8 @@
     "status": "candidate",
     "_origin": "PANKRATION_partIII_10_throw_slam_practical.json",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "referee_focus"
   },
   {
     "id": "SP010",
@@ -7607,7 +7866,8 @@
     "status": "candidate",
     "_origin": "PANKRATION_partIII_10_throw_slam_practical.json",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "referee_focus"
   },
   {
     "id": "NEW271_001",
@@ -7634,7 +7894,8 @@
     "status": "candidate_needs_review",
     "_origin": "PANKRATION_partIII_6_text_disputed_cases.json",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "shared"
   },
   {
     "id": "NEW271_002",
@@ -7661,7 +7922,8 @@
     "status": "candidate_needs_review",
     "_origin": "PANKRATION_partIII_6_text_disputed_cases.json",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "shared"
   },
   {
     "id": "NEW271_003",
@@ -7688,7 +7950,8 @@
     "status": "candidate_needs_review",
     "_origin": "PANKRATION_partIII_6_text_disputed_cases.json",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "shared"
   },
   {
     "id": "NEW271_004",
@@ -7715,7 +7978,8 @@
     "status": "candidate_needs_review",
     "_origin": "PANKRATION_partIII_6_text_disputed_cases.json",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "shared"
   },
   {
     "id": "NEW271_005",
@@ -7742,7 +8006,8 @@
     "status": "candidate_needs_review",
     "_origin": "PANKRATION_partIII_6_text_disputed_cases.json",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "shared"
   },
   {
     "id": "NEW271_006",
@@ -7769,7 +8034,8 @@
     "status": "candidate_needs_review",
     "_origin": "PANKRATION_partIII_6_text_disputed_cases.json",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "shared"
   },
   {
     "id": "NEW277_001",
@@ -7796,7 +8062,8 @@
     "status": "candidate",
     "_origin": "PANKRATION_partIII_10_scoring_cases.json",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "referee_focus"
   },
   {
     "id": "NEW277_002",
@@ -7804,26 +8071,29 @@
     "discipline": "Традиционный",
     "article": 21,
     "pdf_page": 83,
-    "question": "Красный выполнил бросок соперника из стойки без отрыва обеих ног от ковра. Какова оценка?",
+    "question": "Красный выполнил разрешённый бросок соперника из стойки без отрыва обеих ног соперника от ковра. Какова оценка?",
     "options": [
       "1 балл",
       "2 балла",
       "3 балла",
       "Не оценивать"
     ],
-    "correct_index": 3,
-    "answer": "Не оценивать",
+    "correct_index": 0,
+    "answer": "1 балл",
     "topic_group": "Бросок соперника из стойки без отрыва обеих ног от ковра — 1 балл.",
     "source": {
       "document": "Приказ Минспорта России от 10.01.2025 № 6",
       "part": "III",
       "article": 21,
-      "evidence_excerpt": 0
+      "evidence_excerpt": "бросок соперника из стойки без отрыва обеих ног от ковра, или с"
     },
     "status": "candidate",
     "_origin": "PANKRATION_partIII_10_scoring_cases.json",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "referee_focus",
+    "explanation": "За разрешённый бросок соперника из стойки без отрыва обеих ног соперника от ковра начисляется 1 балл. Условие: действие действительно является оцениваемым броском. Основание: часть III, статья 21 правил панкратиона.",
+    "correction_note": "Исправлен неверный ключ «Не оценивать» и добавлено объяснение; сопоставлено с R060 той же статьи. Проверить по действующей редакции правил перед официальной аттестацией."
   },
   {
     "id": "NEW277_003",
@@ -7850,7 +8120,8 @@
     "status": "candidate",
     "_origin": "PANKRATION_partIII_10_scoring_cases.json",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "referee_focus"
   },
   {
     "id": "NEW277_004",
@@ -7877,7 +8148,8 @@
     "status": "candidate",
     "_origin": "PANKRATION_partIII_10_scoring_cases.json",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "referee_focus"
   },
   {
     "id": "NEW277_005",
@@ -7904,7 +8176,8 @@
     "status": "candidate",
     "_origin": "PANKRATION_partIII_10_scoring_cases.json",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "referee_focus"
   },
   {
     "id": "NEW277_006",
@@ -7931,7 +8204,8 @@
     "status": "candidate",
     "_origin": "PANKRATION_partIII_10_scoring_cases.json",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "referee_focus"
   },
   {
     "id": "NEW277_007",
@@ -7958,7 +8232,8 @@
     "status": "candidate",
     "_origin": "PANKRATION_partIII_10_scoring_cases.json",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "referee_focus"
   },
   {
     "id": "NEW277_008",
@@ -7985,7 +8260,8 @@
     "status": "candidate",
     "_origin": "PANKRATION_partIII_10_scoring_cases.json",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "referee_focus"
   },
   {
     "id": "NEW277_009",
@@ -8012,7 +8288,8 @@
     "status": "candidate",
     "_origin": "PANKRATION_partIII_10_scoring_cases.json",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "referee_focus"
   },
   {
     "id": "NEW277_010",
@@ -8039,7 +8316,8 @@
     "status": "candidate",
     "_origin": "PANKRATION_partIII_10_scoring_cases.json",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "referee_focus"
   },
   {
     "id": "NEW287_001",
@@ -8067,7 +8345,8 @@
     "status": "candidate",
     "_origin": "PANKRATION_partIII_10_hold_progression_candidates.json",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "referee_focus"
   },
   {
     "id": "NEW287_002",
@@ -8095,7 +8374,8 @@
     "status": "candidate",
     "_origin": "PANKRATION_partIII_10_hold_progression_candidates.json",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "referee_focus"
   },
   {
     "id": "NEW287_003",
@@ -8123,7 +8403,8 @@
     "status": "candidate",
     "_origin": "PANKRATION_partIII_10_hold_progression_candidates.json",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "referee_focus"
   },
   {
     "id": "NEW287_004",
@@ -8151,7 +8432,8 @@
     "status": "candidate",
     "_origin": "PANKRATION_partIII_10_hold_progression_candidates.json",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "referee_focus"
   },
   {
     "id": "NEW287_005",
@@ -8179,7 +8461,8 @@
     "status": "candidate",
     "_origin": "PANKRATION_partIII_10_hold_progression_candidates.json",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "referee_focus"
   },
   {
     "id": "NEW287_006",
@@ -8207,7 +8490,8 @@
     "status": "candidate",
     "_origin": "PANKRATION_partIII_10_hold_progression_candidates.json",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "referee_focus"
   },
   {
     "id": "NEW287_007",
@@ -8235,7 +8519,8 @@
     "status": "candidate",
     "_origin": "PANKRATION_partIII_10_hold_progression_candidates.json",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "referee_focus"
   },
   {
     "id": "NEW287_008",
@@ -8263,7 +8548,8 @@
     "status": "candidate",
     "_origin": "PANKRATION_partIII_10_hold_progression_candidates.json",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "referee_focus"
   },
   {
     "id": "NEW287_009",
@@ -8291,7 +8577,8 @@
     "status": "candidate",
     "_origin": "PANKRATION_partIII_10_hold_progression_candidates.json",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "referee_focus"
   },
   {
     "id": "NEW287_010",
@@ -8319,7 +8606,8 @@
     "status": "candidate",
     "_origin": "PANKRATION_partIII_10_hold_progression_candidates.json",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "referee_focus"
   },
   {
     "id": "VISIII_001",
@@ -8347,7 +8635,8 @@
     "topic_group": "equipment_gloves_1",
     "_origin": "PANKRATION_partIII_4_official_illustration_questions.json",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "shared"
   },
   {
     "id": "VISIII_002",
@@ -8375,7 +8664,8 @@
     "topic_group": "equipment_gloves_2",
     "_origin": "PANKRATION_partIII_4_official_illustration_questions.json",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "shared"
   },
   {
     "id": "VISIII_003",
@@ -8403,7 +8693,8 @@
     "topic_group": "equipment_gloves_3",
     "_origin": "PANKRATION_partIII_4_official_illustration_questions.json",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "shared"
   },
   {
     "id": "VISIII_004",
@@ -8431,7 +8722,8 @@
     "topic_group": "equipment_gloves_4",
     "_origin": "PANKRATION_partIII_4_official_illustration_questions.json",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "shared"
   },
   {
     "id": "EQ302",
@@ -8458,7 +8750,8 @@
     "status": "candidate_pending_user_approval",
     "_origin": "PANKRATION_partIII_6_equipment_candidates.json",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "shared"
   },
   {
     "id": "EQ303",
@@ -8485,7 +8778,8 @@
     "status": "candidate_pending_user_approval",
     "_origin": "PANKRATION_partIII_6_equipment_candidates.json",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "second_focus"
   },
   {
     "id": "EQ304",
@@ -8512,7 +8806,8 @@
     "status": "candidate_pending_user_approval",
     "_origin": "PANKRATION_partIII_6_equipment_candidates.json",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "shared"
   },
   {
     "id": "EQ305",
@@ -8539,7 +8834,8 @@
     "status": "candidate_pending_user_approval",
     "_origin": "PANKRATION_partIII_6_equipment_candidates.json",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "second_focus"
   },
   {
     "id": "EQ306",
@@ -8566,7 +8862,8 @@
     "status": "candidate_pending_user_approval",
     "_origin": "PANKRATION_partIII_6_equipment_candidates.json",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "shared"
   },
   {
     "id": "EQ307",
@@ -8593,7 +8890,8 @@
     "status": "candidate_pending_user_approval",
     "_origin": "PANKRATION_partIII_6_equipment_candidates.json",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "shared"
   },
   {
     "id": "EQ308",
@@ -8619,7 +8917,8 @@
     },
     "_origin": "PANKRATION_partIII_6_equipment_decisions_candidates.json",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "second_focus"
   },
   {
     "id": "EQ309",
@@ -8645,7 +8944,8 @@
     },
     "_origin": "PANKRATION_partIII_6_equipment_decisions_candidates.json",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "second_focus"
   },
   {
     "id": "EQ310",
@@ -8671,7 +8971,8 @@
     },
     "_origin": "PANKRATION_partIII_6_equipment_decisions_candidates.json",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "second_focus"
   },
   {
     "id": "EQ311",
@@ -8697,7 +8998,8 @@
     },
     "_origin": "PANKRATION_partIII_6_equipment_decisions_candidates.json",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "shared"
   },
   {
     "id": "EQ312",
@@ -8723,7 +9025,8 @@
     },
     "_origin": "PANKRATION_partIII_6_equipment_decisions_candidates.json",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "shared"
   },
   {
     "id": "EQ313",
@@ -8749,7 +9052,8 @@
     },
     "_origin": "PANKRATION_partIII_6_equipment_decisions_candidates.json",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "shared"
   },
   {
     "id": "NEW314",
@@ -8776,7 +9080,8 @@
     "status": "candidate_for_review",
     "_origin": "PANKRATION_partIII_8_knockout_decisions_candidates.json",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "referee_focus"
   },
   {
     "id": "NEW315",
@@ -8803,7 +9108,8 @@
     "status": "candidate_for_review",
     "_origin": "PANKRATION_partIII_8_knockout_decisions_candidates.json",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "referee_focus"
   },
   {
     "id": "NEW316",
@@ -8830,7 +9136,8 @@
     "status": "candidate_for_review",
     "_origin": "PANKRATION_partIII_8_knockout_decisions_candidates.json",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "referee_focus"
   },
   {
     "id": "NEW317",
@@ -8857,7 +9164,8 @@
     "status": "candidate_for_review",
     "_origin": "PANKRATION_partIII_8_knockout_decisions_candidates.json",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "referee_focus"
   },
   {
     "id": "NEW318",
@@ -8884,7 +9192,8 @@
     "status": "candidate_for_review",
     "_origin": "PANKRATION_partIII_8_knockout_decisions_candidates.json",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "referee_focus"
   },
   {
     "id": "NEW319",
@@ -8911,7 +9220,8 @@
     "status": "candidate_for_review",
     "_origin": "PANKRATION_partIII_8_knockout_decisions_candidates.json",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "referee_focus"
   },
   {
     "id": "NEW320",
@@ -8938,7 +9248,8 @@
     "status": "candidate_for_review",
     "_origin": "PANKRATION_partIII_8_knockout_decisions_candidates.json",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "referee_focus"
   },
   {
     "id": "NEW321",
@@ -8965,7 +9276,8 @@
     "status": "candidate_for_review",
     "_origin": "PANKRATION_partIII_8_knockout_decisions_candidates.json",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "referee_focus"
   },
   {
     "id": "NEW322",
@@ -8992,7 +9304,8 @@
     "status": "candidate",
     "_origin": "PANKRATION_partIII_10_injury_referee_candidates.json",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "referee_focus"
   },
   {
     "id": "NEW323",
@@ -9019,7 +9332,8 @@
     "status": "candidate",
     "_origin": "PANKRATION_partIII_10_injury_referee_candidates.json",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "referee_focus"
   },
   {
     "id": "NEW324",
@@ -9046,7 +9360,8 @@
     "status": "candidate",
     "_origin": "PANKRATION_partIII_10_injury_referee_candidates.json",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "referee_focus"
   },
   {
     "id": "NEW325",
@@ -9073,7 +9388,8 @@
     "status": "candidate",
     "_origin": "PANKRATION_partIII_10_injury_referee_candidates.json",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "referee_focus"
   },
   {
     "id": "NEW326",
@@ -9100,7 +9416,8 @@
     "status": "candidate",
     "_origin": "PANKRATION_partIII_10_injury_referee_candidates.json",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "referee_focus"
   },
   {
     "id": "NEW327",
@@ -9127,7 +9444,8 @@
     "status": "candidate",
     "_origin": "PANKRATION_partIII_10_injury_referee_candidates.json",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "referee_focus"
   },
   {
     "id": "NEW328",
@@ -9154,7 +9472,8 @@
     "status": "candidate",
     "_origin": "PANKRATION_partIII_10_injury_referee_candidates.json",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "referee_focus"
   },
   {
     "id": "NEW329",
@@ -9181,7 +9500,8 @@
     "status": "candidate",
     "_origin": "PANKRATION_partIII_10_injury_referee_candidates.json",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "referee_focus"
   },
   {
     "id": "NEW330",
@@ -9208,7 +9528,8 @@
     "status": "candidate",
     "_origin": "PANKRATION_partIII_10_injury_referee_candidates.json",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "referee_focus"
   },
   {
     "id": "NEW331",
@@ -9235,7 +9556,8 @@
     "status": "candidate",
     "_origin": "PANKRATION_partIII_10_injury_referee_candidates.json",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
-    "bank_group": "baseline"
+    "bank_group": "baseline",
+    "role_track": "referee_focus"
   },
   {
     "id": "P3-NEW-001",
@@ -9261,7 +9583,8 @@
     "audit_status": "CANDIDATE_SOURCE_UNVERIFIED",
     "bank_group": "additional",
     "role": "all",
-    "article": 0
+    "article": 0,
+    "role_track": "shared"
   },
   {
     "id": "P3-NEW-002",
@@ -9287,7 +9610,8 @@
     "audit_status": "CANDIDATE_SOURCE_UNVERIFIED",
     "bank_group": "additional",
     "role": "all",
-    "article": 0
+    "article": 0,
+    "role_track": "shared"
   },
   {
     "id": "P3-NEW-003",
@@ -9313,7 +9637,8 @@
     "audit_status": "CANDIDATE_SOURCE_UNVERIFIED",
     "bank_group": "additional",
     "role": "all",
-    "article": 0
+    "article": 0,
+    "role_track": "shared"
   },
   {
     "id": "P3-NEW-004",
@@ -9339,7 +9664,8 @@
     "audit_status": "CANDIDATE_SOURCE_UNVERIFIED",
     "bank_group": "additional",
     "role": "all",
-    "article": 0
+    "article": 0,
+    "role_track": "shared"
   },
   {
     "id": "P3-NEW-005",
@@ -9365,7 +9691,8 @@
     "audit_status": "CANDIDATE_SOURCE_UNVERIFIED",
     "bank_group": "additional",
     "role": "all",
-    "article": 0
+    "article": 0,
+    "role_track": "shared"
   },
   {
     "id": "P3-NEW-006",
@@ -9391,7 +9718,8 @@
     "audit_status": "CANDIDATE_SOURCE_UNVERIFIED",
     "bank_group": "additional",
     "role": "all",
-    "article": 0
+    "article": 0,
+    "role_track": "shared"
   },
   {
     "id": "P3-NEW-008",
@@ -9417,7 +9745,8 @@
     "audit_status": "CANDIDATE_SOURCE_UNVERIFIED",
     "bank_group": "additional",
     "role": "all",
-    "article": 0
+    "article": 0,
+    "role_track": "shared"
   },
   {
     "id": "P3-NEW-009",
@@ -9443,7 +9772,8 @@
     "audit_status": "CANDIDATE_SOURCE_UNVERIFIED",
     "bank_group": "additional",
     "role": "all",
-    "article": 0
+    "article": 0,
+    "role_track": "shared"
   },
   {
     "id": "P3-NEW-011",
@@ -9469,7 +9799,8 @@
     "audit_status": "CANDIDATE_SOURCE_UNVERIFIED",
     "bank_group": "additional",
     "role": "all",
-    "article": 0
+    "article": 0,
+    "role_track": "shared"
   },
   {
     "id": "P3-NEW-012",
@@ -9495,7 +9826,8 @@
     "audit_status": "CANDIDATE_SOURCE_UNVERIFIED",
     "bank_group": "additional",
     "role": "all",
-    "article": 0
+    "article": 0,
+    "role_track": "shared"
   },
   {
     "id": "P3-NEW-013",
@@ -9521,15 +9853,19 @@
     "audit_status": "CANDIDATE_SOURCE_UNVERIFIED",
     "bank_group": "additional",
     "role": "all",
-    "article": 0
+    "article": 0,
+    "role_track": "shared"
   },
   {
     "id": "P3-NEW-015",
     "section": "Весовые категории — традиционный",
     "source": {
+      "document": "Приказ Минспорта России от 16.04.2026 № 316",
       "part": "III",
-      "article": "статья 3, таблица № 8",
-      "page": 67
+      "article": 3,
+      "table": "№ 8",
+      "url": "https://bazanpa.ru/minsport-rossii-pravila-ot16042026-h7098755/",
+      "evidence_excerpt": "Юноши 14–15 лет: весовая категория 32 кг; девушки 14–15 лет: весовая категория 30 кг."
     },
     "question": "Какова самая лёгкая весовая категория юношей 14–15 лет в традиционном панкратионе?",
     "options": [
@@ -9544,10 +9880,12 @@
       "referee",
       "second"
     ],
-    "audit_status": "CANDIDATE_SOURCE_UNVERIFIED",
+    "audit_status": "SOURCE_CHECKED_2026_ARTICLE3_TABLE8",
     "bank_group": "additional",
     "role": "all",
-    "article": 0
+    "article": 3,
+    "role_track": "shared",
+    "explanation": "В таблице № 8 статьи 3 части III правил для юношей 14–15 лет в традиционном панкратионе первая (самая лёгкая) весовая категория — 32 кг. Не путайте с девушками 14–15 лет: у них первая категория — 30 кг."
   },
   {
     "id": "ADD-GEN-001",
@@ -9573,7 +9911,8 @@
     "bank_group": "additional",
     "role": "all",
     "article": 0,
-    "correct_index": 0
+    "correct_index": 0,
+    "role_track": "shared"
   },
   {
     "id": "ADD-GEN-002",
@@ -9599,7 +9938,8 @@
     "bank_group": "additional",
     "role": "all",
     "article": 0,
-    "correct_index": 1
+    "correct_index": 1,
+    "role_track": "shared"
   },
   {
     "id": "ADD-GEN-003",
@@ -9625,7 +9965,8 @@
     "bank_group": "additional",
     "role": "all",
     "article": 0,
-    "correct_index": 2
+    "correct_index": 2,
+    "role_track": "shared"
   },
   {
     "id": "ADD-GEN-004",
@@ -9651,7 +9992,8 @@
     "bank_group": "additional",
     "role": "all",
     "article": 0,
-    "correct_index": 2
+    "correct_index": 2,
+    "role_track": "shared"
   },
   {
     "id": "ADD-GEN-005",
@@ -9677,7 +10019,8 @@
     "bank_group": "additional",
     "role": "all",
     "article": 0,
-    "correct_index": 1
+    "correct_index": 1,
+    "role_track": "shared"
   },
   {
     "id": "ADD-GEN-006",
@@ -9703,7 +10046,8 @@
     "bank_group": "additional",
     "role": "all",
     "article": 0,
-    "correct_index": 0
+    "correct_index": 0,
+    "role_track": "shared"
   },
   {
     "id": "ADD-GEN-007",
@@ -9729,7 +10073,8 @@
     "bank_group": "additional",
     "role": "all",
     "article": 0,
-    "correct_index": 2
+    "correct_index": 2,
+    "role_track": "shared"
   },
   {
     "id": "ADD-GEN-008",
@@ -9755,7 +10100,8 @@
     "bank_group": "additional",
     "role": "all",
     "article": 0,
-    "correct_index": 1
+    "correct_index": 1,
+    "role_track": "shared"
   },
   {
     "id": "ADD-GEN-009",
@@ -9781,7 +10127,8 @@
     "bank_group": "additional",
     "role": "all",
     "article": 0,
-    "correct_index": 2
+    "correct_index": 2,
+    "role_track": "shared"
   },
   {
     "id": "ADD-GEN-010",
@@ -9807,7 +10154,8 @@
     "bank_group": "additional",
     "role": "all",
     "article": 0,
-    "correct_index": 0
+    "correct_index": 0,
+    "role_track": "shared"
   },
   {
     "id": "ADD-GEN-011",
@@ -9833,7 +10181,8 @@
     "bank_group": "additional",
     "role": "all",
     "article": 0,
-    "correct_index": 3
+    "correct_index": 3,
+    "role_track": "shared"
   },
   {
     "id": "ADD-GEN-012",
@@ -9859,7 +10208,8 @@
     "bank_group": "additional",
     "role": "all",
     "article": 0,
-    "correct_index": 0
+    "correct_index": 0,
+    "role_track": "shared"
   },
   {
     "id": "ADD-GEN-013",
@@ -9885,7 +10235,8 @@
     "bank_group": "additional",
     "role": "all",
     "article": 0,
-    "correct_index": 0
+    "correct_index": 0,
+    "role_track": "shared"
   },
   {
     "id": "ADD-GEN-014",
@@ -9911,7 +10262,8 @@
     "bank_group": "additional",
     "role": "all",
     "article": 0,
-    "correct_index": 1
+    "correct_index": 1,
+    "role_track": "second_focus"
   },
   {
     "id": "ADD-GEN-015",
@@ -9937,7 +10289,8 @@
     "bank_group": "additional",
     "role": "all",
     "article": 0,
-    "correct_index": 2
+    "correct_index": 2,
+    "role_track": "shared"
   },
   {
     "id": "ADD-GEN-016",
@@ -9963,7 +10316,8 @@
     "bank_group": "additional",
     "role": "all",
     "article": 0,
-    "correct_index": 3
+    "correct_index": 3,
+    "role_track": "second_focus"
   },
   {
     "id": "ADD-GEN-017",
@@ -9989,7 +10343,8 @@
     "bank_group": "additional",
     "role": "all",
     "article": 0,
-    "correct_index": 2
+    "correct_index": 2,
+    "role_track": "shared"
   },
   {
     "id": "ADD-GEN-018",
@@ -10015,7 +10370,8 @@
     "bank_group": "additional",
     "role": "all",
     "article": 0,
-    "correct_index": 0
+    "correct_index": 0,
+    "role_track": "shared"
   },
   {
     "id": "ADD-GEN-019",
@@ -10041,7 +10397,8 @@
     "bank_group": "additional",
     "role": "all",
     "article": 0,
-    "correct_index": 2
+    "correct_index": 2,
+    "role_track": "shared"
   },
   {
     "id": "ADD-GEN-020",
@@ -10067,7 +10424,8 @@
     "bank_group": "additional",
     "role": "all",
     "article": 0,
-    "correct_index": 1
+    "correct_index": 1,
+    "role_track": "shared"
   },
   {
     "id": "ADD-GEN-021",
@@ -10093,7 +10451,8 @@
     "bank_group": "additional",
     "role": "all",
     "article": 0,
-    "correct_index": 3
+    "correct_index": 3,
+    "role_track": "shared"
   },
   {
     "id": "NEW-GEN-2025-001",
@@ -10112,7 +10471,8 @@
     "audit_status": "CANDIDATE_SOURCE_UNVERIFIED",
     "bank_group": "additional",
     "role": "all",
-    "article": 0
+    "article": 0,
+    "role_track": "shared"
   },
   {
     "id": "NEW-GEN-2025-002",
@@ -10131,7 +10491,8 @@
     "audit_status": "CANDIDATE_SOURCE_UNVERIFIED",
     "bank_group": "additional",
     "role": "all",
-    "article": 0
+    "article": 0,
+    "role_track": "shared"
   },
   {
     "id": "NEW-GEN-2025-003",
@@ -10150,7 +10511,8 @@
     "audit_status": "CANDIDATE_SOURCE_UNVERIFIED",
     "bank_group": "additional",
     "role": "all",
-    "article": 0
+    "article": 0,
+    "role_track": "shared"
   },
   {
     "id": "NEW-GEN-2025-004",
@@ -10169,7 +10531,8 @@
     "audit_status": "CANDIDATE_SOURCE_UNVERIFIED",
     "bank_group": "additional",
     "role": "all",
-    "article": 0
+    "article": 0,
+    "role_track": "shared"
   },
   {
     "id": "NEW-GEN-2025-005",
@@ -10188,7 +10551,8 @@
     "audit_status": "CANDIDATE_SOURCE_UNVERIFIED",
     "bank_group": "additional",
     "role": "all",
-    "article": 0
+    "article": 0,
+    "role_track": "shared"
   },
   {
     "id": "NEW-GEN-2025-006",
@@ -10207,7 +10571,8 @@
     "audit_status": "CANDIDATE_SOURCE_UNVERIFIED",
     "bank_group": "additional",
     "role": "all",
-    "article": 0
+    "article": 0,
+    "role_track": "shared"
   },
   {
     "id": "NEW-GEN-2025-007",
@@ -10226,7 +10591,8 @@
     "audit_status": "CANDIDATE_SOURCE_UNVERIFIED",
     "bank_group": "additional",
     "role": "all",
-    "article": 0
+    "article": 0,
+    "role_track": "shared"
   },
   {
     "id": "NEW-GEN-2025-008",
@@ -10245,7 +10611,8 @@
     "audit_status": "CANDIDATE_SOURCE_UNVERIFIED",
     "bank_group": "additional",
     "role": "all",
-    "article": 0
+    "article": 0,
+    "role_track": "shared"
   },
   {
     "id": "NEW-GEN-2025-009",
@@ -10264,7 +10631,8 @@
     "audit_status": "CANDIDATE_SOURCE_UNVERIFIED",
     "bank_group": "additional",
     "role": "all",
-    "article": 0
+    "article": 0,
+    "role_track": "shared"
   },
   {
     "id": "NEW-GEN-2025-010",
@@ -10283,7 +10651,8 @@
     "audit_status": "CANDIDATE_SOURCE_UNVERIFIED",
     "bank_group": "additional",
     "role": "all",
-    "article": 0
+    "article": 0,
+    "role_track": "shared"
   },
   {
     "id": "NEW-GEN-2025-011",
@@ -10302,7 +10671,8 @@
     "audit_status": "CANDIDATE_SOURCE_UNVERIFIED",
     "bank_group": "additional",
     "role": "all",
-    "article": 0
+    "article": 0,
+    "role_track": "shared"
   },
   {
     "id": "NEW-GEN-2025-012",
@@ -10321,7 +10691,8 @@
     "audit_status": "CANDIDATE_SOURCE_UNVERIFIED",
     "bank_group": "additional",
     "role": "all",
-    "article": 0
+    "article": 0,
+    "role_track": "shared"
   },
   {
     "id": "NEW-GEN-2025-013",
@@ -10340,7 +10711,8 @@
     "audit_status": "CANDIDATE_SOURCE_UNVERIFIED",
     "bank_group": "additional",
     "role": "all",
-    "article": 0
+    "article": 0,
+    "role_track": "shared"
   },
   {
     "id": "NEW-GEN-2025-014",
@@ -10359,7 +10731,8 @@
     "audit_status": "CANDIDATE_SOURCE_UNVERIFIED",
     "bank_group": "additional",
     "role": "all",
-    "article": 0
+    "article": 0,
+    "role_track": "shared"
   },
   {
     "id": "NEW-GEN-2025-015",
@@ -10378,7 +10751,8 @@
     "audit_status": "CANDIDATE_SOURCE_UNVERIFIED",
     "bank_group": "additional",
     "role": "all",
-    "article": 0
+    "article": 0,
+    "role_track": "shared"
   },
   {
     "id": "NEW-2025-REF-001",
@@ -10400,7 +10774,8 @@
     "audit_status": "CANDIDATE_SOURCE_UNVERIFIED",
     "bank_group": "additional",
     "role": "all",
-    "article": 0
+    "article": 0,
+    "role_track": "shared"
   },
   {
     "id": "NEW-2025-REF-002",
@@ -10422,7 +10797,8 @@
     "audit_status": "CANDIDATE_SOURCE_UNVERIFIED",
     "bank_group": "additional",
     "role": "all",
-    "article": 0
+    "article": 0,
+    "role_track": "shared"
   },
   {
     "id": "NEW-2025-REF-003",
@@ -10444,7 +10820,8 @@
     "audit_status": "CANDIDATE_SOURCE_UNVERIFIED",
     "bank_group": "additional",
     "role": "all",
-    "article": 0
+    "article": 0,
+    "role_track": "shared"
   },
   {
     "id": "NEW-2025-REF-004",
@@ -10466,7 +10843,8 @@
     "audit_status": "CANDIDATE_SOURCE_UNVERIFIED",
     "bank_group": "additional",
     "role": "all",
-    "article": 0
+    "article": 0,
+    "role_track": "shared"
   },
   {
     "id": "NEW-2025-REF-005",
@@ -10488,7 +10866,8 @@
     "audit_status": "CANDIDATE_SOURCE_UNVERIFIED",
     "bank_group": "additional",
     "role": "all",
-    "article": 0
+    "article": 0,
+    "role_track": "shared"
   },
   {
     "id": "NEW-2025-REF-006",
@@ -10510,7 +10889,8 @@
     "audit_status": "CANDIDATE_SOURCE_UNVERIFIED",
     "bank_group": "additional",
     "role": "all",
-    "article": 0
+    "article": 0,
+    "role_track": "shared"
   },
   {
     "id": "NEW-2025-REF-007",
@@ -10532,7 +10912,8 @@
     "audit_status": "CANDIDATE_SOURCE_UNVERIFIED",
     "bank_group": "additional",
     "role": "all",
-    "article": 0
+    "article": 0,
+    "role_track": "shared"
   },
   {
     "id": "NEW-2025-REF-008",
@@ -10554,7 +10935,8 @@
     "audit_status": "CANDIDATE_SOURCE_UNVERIFIED",
     "bank_group": "additional",
     "role": "all",
-    "article": 0
+    "article": 0,
+    "role_track": "shared"
   },
   {
     "id": "NEW-2025-REF-009",
@@ -10576,7 +10958,8 @@
     "audit_status": "CANDIDATE_SOURCE_UNVERIFIED",
     "bank_group": "additional",
     "role": "all",
-    "article": 0
+    "article": 0,
+    "role_track": "shared"
   },
   {
     "id": "NEW-2025-REF-010",
@@ -10598,7 +10981,8 @@
     "audit_status": "CANDIDATE_SOURCE_UNVERIFIED",
     "bank_group": "additional",
     "role": "all",
-    "article": 0
+    "article": 0,
+    "role_track": "shared"
   },
   {
     "id": "NEW-2025-REF-011",
@@ -10620,7 +11004,8 @@
     "audit_status": "CANDIDATE_SOURCE_UNVERIFIED",
     "bank_group": "additional",
     "role": "all",
-    "article": 0
+    "article": 0,
+    "role_track": "shared"
   },
   {
     "id": "NEW-2025-SAFETY-001",
@@ -10653,7 +11038,8 @@
     "audit_status": "CANDIDATE_SOURCE_UNVERIFIED",
     "bank_group": "additional",
     "role": "all",
-    "article": 0
+    "article": 0,
+    "role_track": "shared"
   },
   {
     "id": "NEW-2025-SAFETY-002",
@@ -10686,7 +11072,8 @@
     "audit_status": "CANDIDATE_SOURCE_UNVERIFIED",
     "bank_group": "additional",
     "role": "all",
-    "article": 0
+    "article": 0,
+    "role_track": "shared"
   },
   {
     "id": "NEW-2025-SAFETY-003",
@@ -10719,7 +11106,8 @@
     "audit_status": "CANDIDATE_SOURCE_UNVERIFIED",
     "bank_group": "additional",
     "role": "all",
-    "article": 0
+    "article": 0,
+    "role_track": "shared"
   },
   {
     "id": "NEW-2025-SAFETY-004",
@@ -10752,7 +11140,8 @@
     "audit_status": "CANDIDATE_SOURCE_UNVERIFIED",
     "bank_group": "additional",
     "role": "all",
-    "article": 0
+    "article": 0,
+    "role_track": "second_focus"
   },
   {
     "id": "NEW-2025-SAFETY-005",
@@ -10785,7 +11174,8 @@
     "audit_status": "CANDIDATE_SOURCE_UNVERIFIED",
     "bank_group": "additional",
     "role": "all",
-    "article": 0
+    "article": 0,
+    "role_track": "shared"
   },
   {
     "id": "NEW-2025-SAFETY-006",
@@ -10818,7 +11208,8 @@
     "audit_status": "CANDIDATE_SOURCE_UNVERIFIED",
     "bank_group": "additional",
     "role": "all",
-    "article": 0
+    "article": 0,
+    "role_track": "shared"
   },
   {
     "id": "NEW-2025-SAFETY-007",
@@ -10851,7 +11242,8 @@
     "audit_status": "CANDIDATE_SOURCE_UNVERIFIED",
     "bank_group": "additional",
     "role": "all",
-    "article": 0
+    "article": 0,
+    "role_track": "shared"
   },
   {
     "id": "NEW-2025-SAFETY-008",
@@ -10884,7 +11276,8 @@
     "audit_status": "CANDIDATE_SOURCE_UNVERIFIED",
     "bank_group": "additional",
     "role": "all",
-    "article": 0
+    "article": 0,
+    "role_track": "shared"
   },
   {
     "id": "NEW-2025-SAFETY-009",
@@ -10917,7 +11310,8 @@
     "audit_status": "CANDIDATE_SOURCE_UNVERIFIED",
     "bank_group": "additional",
     "role": "all",
-    "article": 0
+    "article": 0,
+    "role_track": "shared"
   },
   {
     "id": "NEW-2025-SAFETY-010",
@@ -10950,7 +11344,8 @@
     "audit_status": "CANDIDATE_SOURCE_UNVERIFIED",
     "bank_group": "additional",
     "role": "all",
-    "article": 0
+    "article": 0,
+    "role_track": "shared"
   },
   {
     "id": "NEW-2025-SAFETY-011",
@@ -10983,7 +11378,8 @@
     "audit_status": "CANDIDATE_SOURCE_UNVERIFIED",
     "bank_group": "additional",
     "role": "all",
-    "article": 0
+    "article": 0,
+    "role_track": "shared"
   },
   {
     "id": "NEW-2025-SAFETY-012",
@@ -11016,6 +11412,7 @@
     "audit_status": "CANDIDATE_SOURCE_UNVERIFIED",
     "bank_group": "additional",
     "role": "all",
-    "article": 0
+    "article": 0,
+    "role_track": "shared"
   }
 ]
