@@ -3518,8 +3518,9 @@
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
     "bank_group": "baseline",
-    "article": 0,
-    "role_track": "referee_focus"
+    "article": 21,
+    "role_track": "referee_focus",
+    "answer": "Баллы не начисляются"
   },
   {
     "id": "N021_08",
@@ -3547,8 +3548,9 @@
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
     "bank_group": "baseline",
-    "article": 0,
-    "role_track": "referee_focus"
+    "article": 21,
+    "role_track": "referee_focus",
+    "answer": "1 балл"
   },
   {
     "id": "N021_09",
@@ -3576,8 +3578,9 @@
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
     "bank_group": "baseline",
-    "article": 0,
-    "role_track": "referee_focus"
+    "article": 21,
+    "role_track": "referee_focus",
+    "answer": "Не начислять баллы обоим"
   },
   {
     "id": "N021_10",
@@ -3605,8 +3608,9 @@
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
     "bank_group": "baseline",
-    "article": 0,
-    "role_track": "referee_focus"
+    "article": 21,
+    "role_track": "referee_focus",
+    "answer": "Оценить действия в соответствии с их разной балльной стоимостью"
   },
   {
     "id": "N021_11",
@@ -3634,8 +3638,9 @@
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
     "bank_group": "baseline",
-    "article": 0,
-    "role_track": "referee_focus"
+    "article": 21,
+    "role_track": "referee_focus",
+    "answer": "Не оценивать бросок"
   },
   {
     "id": "N021_12",
@@ -3663,8 +3668,9 @@
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
     "bank_group": "baseline",
-    "article": 0,
-    "role_track": "referee_focus"
+    "article": 21,
+    "role_track": "referee_focus",
+    "answer": "Баллы за бросок не начисляются"
   },
   {
     "id": "N021_13",
@@ -3692,8 +3698,9 @@
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
     "bank_group": "baseline",
-    "article": 0,
-    "role_track": "referee_focus"
+    "article": 21,
+    "role_track": "referee_focus",
+    "answer": "Оценивать как бросок из стойки"
   },
   {
     "id": "N021_14",
@@ -3721,8 +3728,9 @@
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
     "bank_group": "baseline",
-    "article": 0,
-    "role_track": "referee_focus"
+    "article": 21,
+    "role_track": "referee_focus",
+    "answer": "Руководитель ковра"
   },
   {
     "id": "N021_15",
@@ -3750,8 +3758,9 @@
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
     "bank_group": "baseline",
-    "article": 0,
-    "role_track": "referee_focus"
+    "article": 21,
+    "role_track": "referee_focus",
+    "answer": "Да, вправе принять окончательное решение, не прерывая встречу"
   },
   {
     "id": "N021_16",
@@ -3779,8 +3788,9 @@
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
     "bank_group": "baseline",
-    "article": 0,
-    "role_track": "referee_focus"
+    "article": 21,
+    "role_track": "referee_focus",
+    "answer": "Нет, единоличное решение не допускается"
   },
   {
     "id": "N021_17",
@@ -3808,8 +3818,9 @@
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
     "bank_group": "baseline",
-    "article": 0,
-    "role_track": "referee_focus"
+    "article": 21,
+    "role_track": "referee_focus",
+    "answer": "Да, при выполнении условий оцениваемого удержания"
   },
   {
     "id": "P20-001",
@@ -3840,8 +3851,9 @@
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
     "bank_group": "baseline",
-    "article": 0,
-    "role_track": "referee_focus"
+    "article": 20,
+    "role_track": "referee_focus",
+    "answer": "Официальное замечание"
   },
   {
     "id": "P20-002",
@@ -3872,8 +3884,9 @@
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
     "bank_group": "baseline",
-    "article": 0,
-    "role_track": "referee_focus"
+    "article": 20,
+    "role_track": "referee_focus",
+    "answer": "Предупреждение"
   },
   {
     "id": "P20-003",
@@ -3904,8 +3917,9 @@
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
     "bank_group": "baseline",
-    "article": 0,
-    "role_track": "referee_focus"
+    "article": 20,
+    "role_track": "referee_focus",
+    "answer": "Второе предупреждение"
   },
   {
     "id": "P20-004",
@@ -3936,8 +3950,9 @@
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
     "bank_group": "baseline",
-    "article": 0,
-    "role_track": "referee_focus"
+    "article": 20,
+    "role_track": "referee_focus",
+    "answer": "Замечание"
   },
   {
     "id": "P20-005",
@@ -3968,8 +3983,9 @@
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
     "bank_group": "baseline",
-    "article": 0,
-    "role_track": "referee_focus"
+    "article": 20,
+    "role_track": "referee_focus",
+    "answer": "Замечание"
   },
   {
     "id": "P20-006",
@@ -4000,8 +4016,9 @@
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
     "bank_group": "baseline",
-    "article": 0,
-    "role_track": "referee_focus"
+    "article": 20,
+    "role_track": "referee_focus",
+    "answer": "Предупреждение"
   },
   {
     "id": "P20-007",
@@ -4032,8 +4049,9 @@
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
     "bank_group": "baseline",
-    "article": 0,
-    "role_track": "referee_focus"
+    "article": 20,
+    "role_track": "referee_focus",
+    "answer": "Предупреждение"
   },
   {
     "id": "P20-008",
@@ -4064,8 +4082,9 @@
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
     "bank_group": "baseline",
-    "article": 0,
-    "role_track": "referee_focus"
+    "article": 20,
+    "role_track": "referee_focus",
+    "answer": "Дисквалификация в данной встрече"
   },
   {
     "id": "P20-009",
@@ -4096,8 +4115,9 @@
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
     "bank_group": "baseline",
-    "article": 0,
-    "role_track": "referee_focus"
+    "article": 20,
+    "role_track": "referee_focus",
+    "answer": "Предупреждение"
   },
   {
     "id": "P20-010",
@@ -4128,8 +4148,9 @@
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
     "bank_group": "baseline",
-    "article": 0,
-    "role_track": "referee_focus"
+    "article": 20,
+    "role_track": "referee_focus",
+    "answer": "Дисквалификация в данной встрече"
   },
   {
     "id": "P20-011",
@@ -4160,8 +4181,9 @@
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
     "bank_group": "baseline",
-    "article": 0,
-    "role_track": "referee_focus"
+    "article": 20,
+    "role_track": "referee_focus",
+    "answer": "Дисквалификация в данной встрече"
   },
   {
     "id": "P20-012",
@@ -4192,8 +4214,9 @@
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
     "bank_group": "baseline",
-    "article": 0,
-    "role_track": "referee_focus"
+    "article": 20,
+    "role_track": "referee_focus",
+    "answer": "Дисквалификация в данной встрече"
   },
   {
     "id": "P20-013",
@@ -4224,8 +4247,9 @@
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
     "bank_group": "baseline",
-    "article": 0,
-    "role_track": "referee_focus"
+    "article": 20,
+    "role_track": "referee_focus",
+    "answer": "Дисквалификация в данной встрече"
   },
   {
     "id": "P20-014",
@@ -4256,8 +4280,9 @@
     "_origin": "182_grouped_bank",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
     "bank_group": "baseline",
-    "article": 0,
-    "role_track": "referee_focus"
+    "article": 20,
+    "role_track": "referee_focus",
+    "answer": "Дисквалификация в данной встрече"
   },
   {
     "id": "V22_01",
@@ -8636,7 +8661,8 @@
     "_origin": "PANKRATION_partIII_4_official_illustration_questions.json",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
     "bank_group": "baseline",
-    "role_track": "shared"
+    "role_track": "shared",
+    "answer": "Ударно-захватные с защитой большого пальца и индивидуальным «наперсником» для каждого пальца"
   },
   {
     "id": "VISIII_002",
@@ -8665,7 +8691,8 @@
     "_origin": "PANKRATION_partIII_4_official_illustration_questions.json",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
     "bank_group": "baseline",
-    "role_track": "shared"
+    "role_track": "shared",
+    "answer": "35 мм"
   },
   {
     "id": "VISIII_003",
@@ -8694,7 +8721,8 @@
     "_origin": "PANKRATION_partIII_4_official_illustration_questions.json",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
     "bank_group": "baseline",
-    "role_track": "shared"
+    "role_track": "shared",
+    "answer": "Двойная фиксация кисти"
   },
   {
     "id": "VISIII_004",
@@ -8723,7 +8751,8 @@
     "_origin": "PANKRATION_partIII_4_official_illustration_questions.json",
     "audit_status": "STRUCTURE_OK_SOURCE_UNVERIFIED",
     "bank_group": "baseline",
-    "role_track": "shared"
+    "role_track": "shared",
+    "answer": "Чёрный, за исключением разрешённых логотипов"
   },
   {
     "id": "EQ302",
@@ -9584,7 +9613,8 @@
     "bank_group": "additional",
     "role": "all",
     "article": 0,
-    "role_track": "shared"
+    "role_track": "shared",
+    "answer": "18–19 лет"
   },
   {
     "id": "P3-NEW-002",
@@ -9611,7 +9641,8 @@
     "bank_group": "additional",
     "role": "all",
     "article": 0,
-    "role_track": "shared"
+    "role_track": "shared",
+    "answer": "В календарный год проведения соревнований"
   },
   {
     "id": "P3-NEW-003",
@@ -9638,7 +9669,8 @@
     "bank_group": "additional",
     "role": "all",
     "article": 0,
-    "role_track": "shared"
+    "role_track": "shared",
+    "answer": "Нет"
   },
   {
     "id": "P3-NEW-004",
@@ -9665,7 +9697,8 @@
     "bank_group": "additional",
     "role": "all",
     "article": 0,
-    "role_track": "shared"
+    "role_track": "shared",
+    "answer": "14–15 лет"
   },
   {
     "id": "P3-NEW-005",
@@ -9692,7 +9725,8 @@
     "bank_group": "additional",
     "role": "all",
     "article": 0,
-    "role_track": "shared"
+    "role_track": "shared",
+    "answer": "14–15 и 16–17 лет"
   },
   {
     "id": "P3-NEW-006",
@@ -9719,7 +9753,8 @@
     "bank_group": "additional",
     "role": "all",
     "article": 0,
-    "role_track": "shared"
+    "role_track": "shared",
+    "answer": "В одной"
   },
   {
     "id": "P3-NEW-008",
@@ -9746,7 +9781,8 @@
     "bank_group": "additional",
     "role": "all",
     "article": 0,
-    "role_track": "shared"
+    "role_track": "shared",
+    "answer": "В шортах и футболке (рашгарде)"
   },
   {
     "id": "P3-NEW-009",
@@ -9773,7 +9809,8 @@
     "bank_group": "additional",
     "role": "all",
     "article": 0,
-    "role_track": "shared"
+    "role_track": "shared",
+    "answer": "Только в классическом панкратионе"
   },
   {
     "id": "P3-NEW-011",
@@ -9800,7 +9837,8 @@
     "bank_group": "additional",
     "role": "all",
     "article": 0,
-    "role_track": "shared"
+    "role_track": "shared",
+    "answer": "В форме чулок без застёжек"
   },
   {
     "id": "P3-NEW-012",
@@ -9827,7 +9865,8 @@
     "bank_group": "additional",
     "role": "all",
     "article": 0,
-    "role_track": "shared"
+    "role_track": "shared",
+    "answer": "Красный или синий согласно цвету угла"
   },
   {
     "id": "P3-NEW-013",
@@ -9854,7 +9893,8 @@
     "bank_group": "additional",
     "role": "all",
     "article": 0,
-    "role_track": "shared"
+    "role_track": "shared",
+    "answer": "30 кг"
   },
   {
     "id": "P3-NEW-015",
@@ -9885,7 +9925,8 @@
     "role": "all",
     "article": 3,
     "role_track": "shared",
-    "explanation": "В таблице № 8 статьи 3 части III правил для юношей 14–15 лет в традиционном панкратионе первая (самая лёгкая) весовая категория — 32 кг. Не путайте с девушками 14–15 лет: у них первая категория — 30 кг."
+    "explanation": "В таблице № 8 статьи 3 части III правил для юношей 14–15 лет в традиционном панкратионе первая (самая лёгкая) весовая категория — 32 кг. Не путайте с девушками 14–15 лет: у них первая категория — 30 кг.",
+    "answer": "32 кг"
   },
   {
     "id": "ADD-GEN-001",
@@ -9912,7 +9953,8 @@
     "role": "all",
     "article": 0,
     "correct_index": 0,
-    "role_track": "shared"
+    "role_track": "shared",
+    "answer": "Прямое выбывание и нордическая (круговая)"
   },
   {
     "id": "ADD-GEN-002",
@@ -9939,7 +9981,8 @@
     "role": "all",
     "article": 0,
     "correct_index": 1,
-    "role_track": "shared"
+    "role_track": "shared",
+    "answer": "Более 8"
   },
   {
     "id": "ADD-GEN-003",
@@ -9966,7 +10009,8 @@
     "role": "all",
     "article": 0,
     "correct_index": 2,
-    "role_track": "shared"
+    "role_track": "shared",
+    "answer": "Для приведения числа участников к 8, 16, 32, 64 и т. д."
   },
   {
     "id": "ADD-GEN-004",
@@ -9993,7 +10037,8 @@
     "role": "all",
     "article": 0,
     "correct_index": 2,
-    "role_track": "shared"
+    "role_track": "shared",
+    "answer": "Все спортсмены, проигравшие финалистам"
   },
   {
     "id": "ADD-GEN-005",
@@ -10020,7 +10065,8 @@
     "role": "all",
     "article": 0,
     "correct_index": 1,
-    "role_track": "shared"
+    "role_track": "shared",
+    "answer": "Две"
   },
   {
     "id": "ADD-GEN-006",
@@ -10047,7 +10093,8 @@
     "role": "all",
     "article": 0,
     "correct_index": 0,
-    "role_track": "shared"
+    "role_track": "shared",
+    "answer": "Не более 5"
   },
   {
     "id": "ADD-GEN-007",
@@ -10074,7 +10121,8 @@
     "role": "all",
     "article": 0,
     "correct_index": 2,
-    "role_track": "shared"
+    "role_track": "shared",
+    "answer": "Две группы, в каждой круговая система"
   },
   {
     "id": "ADD-GEN-008",
@@ -10101,7 +10149,8 @@
     "role": "all",
     "article": 0,
     "correct_index": 1,
-    "role_track": "shared"
+    "role_track": "shared",
+    "answer": "Группа A: нечётные; B: чётные"
   },
   {
     "id": "ADD-GEN-009",
@@ -10128,7 +10177,8 @@
     "role": "all",
     "article": 0,
     "correct_index": 2,
-    "role_track": "shared"
+    "role_track": "shared",
+    "answer": "Победитель A и второй B"
   },
   {
     "id": "ADD-GEN-010",
@@ -10155,7 +10205,8 @@
     "role": "all",
     "article": 0,
     "correct_index": 0,
-    "role_track": "shared"
+    "role_track": "shared",
+    "answer": "Одну"
   },
   {
     "id": "ADD-GEN-011",
@@ -10182,7 +10233,8 @@
     "role": "all",
     "article": 0,
     "correct_index": 3,
-    "role_track": "shared"
+    "role_track": "shared",
+    "answer": "Результаты для повышения или подтверждения квалификации, без определения мест"
   },
   {
     "id": "ADD-GEN-012",
@@ -10209,7 +10261,8 @@
     "role": "all",
     "article": 0,
     "correct_index": 0,
-    "role_track": "shared"
+    "role_track": "shared",
+    "answer": "Положение о соревнованиях"
   },
   {
     "id": "ADD-GEN-013",
@@ -10236,7 +10289,8 @@
     "role": "all",
     "article": 0,
     "correct_index": 0,
-    "role_track": "shared"
+    "role_track": "shared",
+    "answer": "Его соперник проходит дальше без борьбы"
   },
   {
     "id": "ADD-GEN-014",
@@ -10263,7 +10317,8 @@
     "role": "all",
     "article": 0,
     "correct_index": 1,
-    "role_track": "second_focus"
+    "role_track": "second_focus",
+    "answer": "В том числе до процедуры взвешивания"
   },
   {
     "id": "ADD-GEN-015",
@@ -10290,7 +10345,8 @@
     "role": "all",
     "article": 0,
     "correct_index": 2,
-    "role_track": "shared"
+    "role_track": "shared",
+    "answer": "Отменяют и повторяют жеребьёвку с согласия главного судьи"
   },
   {
     "id": "ADD-GEN-016",
@@ -10317,7 +10373,8 @@
     "role": "all",
     "article": 0,
     "correct_index": 3,
-    "role_track": "second_focus"
+    "role_track": "second_focus",
+    "answer": "Нет"
   },
   {
     "id": "ADD-GEN-017",
@@ -10344,7 +10401,8 @@
     "role": "all",
     "article": 0,
     "correct_index": 2,
-    "role_track": "shared"
+    "role_track": "shared",
+    "answer": "20 минут"
   },
   {
     "id": "ADD-GEN-018",
@@ -10371,7 +10429,8 @@
     "role": "all",
     "article": 0,
     "correct_index": 0,
-    "role_track": "shared"
+    "role_track": "shared",
+    "answer": "Один"
   },
   {
     "id": "ADD-GEN-019",
@@ -10398,7 +10457,8 @@
     "role": "all",
     "article": 0,
     "correct_index": 2,
-    "role_track": "shared"
+    "role_track": "shared",
+    "answer": "5 минут"
   },
   {
     "id": "ADD-GEN-020",
@@ -10425,7 +10485,8 @@
     "role": "all",
     "article": 0,
     "correct_index": 1,
-    "role_track": "shared"
+    "role_track": "shared",
+    "answer": "4"
   },
   {
     "id": "ADD-GEN-021",
@@ -10452,7 +10513,8 @@
     "role": "all",
     "article": 0,
     "correct_index": 3,
-    "role_track": "shared"
+    "role_track": "shared",
+    "answer": "Более 2 минут"
   },
   {
     "id": "NEW-GEN-2025-001",
@@ -10472,7 +10534,8 @@
     "bank_group": "additional",
     "role": "all",
     "article": 0,
-    "role_track": "shared"
+    "role_track": "shared",
+    "answer": "На всех официальных спортивных соревнованиях на территории РФ"
   },
   {
     "id": "NEW-GEN-2025-002",
@@ -10492,7 +10555,8 @@
     "bank_group": "additional",
     "role": "all",
     "article": 0,
-    "role_track": "shared"
+    "role_track": "shared",
+    "answer": "Руководители команд, тренеры, спортсмены и судьи"
   },
   {
     "id": "NEW-GEN-2025-003",
@@ -10512,7 +10576,8 @@
     "bank_group": "additional",
     "role": "all",
     "article": 0,
-    "role_track": "shared"
+    "role_track": "shared",
+    "answer": "Принцип «Честной борьбы» и запрет преднамеренно травмировать соперника"
   },
   {
     "id": "NEW-GEN-2025-004",
@@ -10532,7 +10597,8 @@
     "bank_group": "additional",
     "role": "all",
     "article": 0,
-    "role_track": "shared"
+    "role_track": "shared",
+    "answer": "Панкратион классический"
   },
   {
     "id": "NEW-GEN-2025-005",
@@ -10552,7 +10618,8 @@
     "bank_group": "additional",
     "role": "all",
     "article": 0,
-    "role_track": "shared"
+    "role_track": "shared",
+    "answer": "Раздел с ограничением ударной техники"
   },
   {
     "id": "NEW-GEN-2025-006",
@@ -10572,7 +10639,8 @@
     "bank_group": "additional",
     "role": "all",
     "article": 0,
-    "role_track": "shared"
+    "role_track": "shared",
+    "answer": "Система соревнований и обязанности судейских бригад"
   },
   {
     "id": "NEW-GEN-2025-007",
@@ -10592,7 +10660,8 @@
     "bank_group": "additional",
     "role": "all",
     "article": 0,
-    "role_track": "shared"
+    "role_track": "shared",
+    "answer": "Спортсмены, тренеры, судьи и руководители команд"
   },
   {
     "id": "NEW-GEN-2025-008",
@@ -10612,7 +10681,8 @@
     "bank_group": "additional",
     "role": "all",
     "article": 0,
-    "role_track": "shared"
+    "role_track": "shared",
+    "answer": "Всероссийский реестр видов спорта"
   },
   {
     "id": "NEW-GEN-2025-009",
@@ -10632,7 +10702,8 @@
     "bank_group": "additional",
     "role": "all",
     "article": 0,
-    "role_track": "shared"
+    "role_track": "shared",
+    "answer": "Только одну"
   },
   {
     "id": "NEW-GEN-2025-010",
@@ -10652,7 +10723,8 @@
     "bank_group": "additional",
     "role": "all",
     "article": 0,
-    "role_track": "shared"
+    "role_track": "shared",
+    "answer": "В шортах с голым торсом"
   },
   {
     "id": "NEW-GEN-2025-011",
@@ -10672,7 +10744,8 @@
     "bank_group": "additional",
     "role": "all",
     "article": 0,
-    "role_track": "shared"
+    "role_track": "shared",
+    "answer": "В шортах и футболке (рашгарде)"
   },
   {
     "id": "NEW-GEN-2025-012",
@@ -10692,7 +10765,8 @@
     "bank_group": "additional",
     "role": "all",
     "article": 0,
-    "role_track": "shared"
+    "role_track": "shared",
+    "answer": "Юноши и девушки 14–15 и 16–17 лет"
   },
   {
     "id": "NEW-GEN-2025-013",
@@ -10712,7 +10786,8 @@
     "bank_group": "additional",
     "role": "all",
     "article": 0,
-    "role_track": "shared"
+    "role_track": "shared",
+    "answer": "По настоящим Правилам и Всероссийскому реестру видов спорта"
   },
   {
     "id": "NEW-GEN-2025-014",
@@ -10732,7 +10807,8 @@
     "bank_group": "additional",
     "role": "all",
     "article": 0,
-    "role_track": "shared"
+    "role_track": "shared",
+    "answer": "Нет"
   },
   {
     "id": "NEW-GEN-2025-015",
@@ -10752,7 +10828,8 @@
     "bank_group": "additional",
     "role": "all",
     "article": 0,
-    "role_track": "shared"
+    "role_track": "shared",
+    "answer": "По достижению установленного возраста в календарный год соревнований"
   },
   {
     "id": "NEW-2025-REF-001",
@@ -10775,7 +10852,8 @@
     "bank_group": "additional",
     "role": "all",
     "article": 0,
-    "role_track": "shared"
+    "role_track": "shared",
+    "answer": "Нет, звук сам по себе не основание для оценки"
   },
   {
     "id": "NEW-2025-REF-002",
@@ -10798,7 +10876,8 @@
     "bank_group": "additional",
     "role": "all",
     "article": 0,
-    "role_track": "shared"
+    "role_track": "shared",
+    "answer": "Нет, лёгкое касание или скольжение не оценивается"
   },
   {
     "id": "NEW-2025-REF-003",
@@ -10821,7 +10900,8 @@
     "bank_group": "additional",
     "role": "all",
     "article": 0,
-    "role_track": "shared"
+    "role_track": "shared",
+    "answer": "Только первый"
   },
   {
     "id": "NEW-2025-REF-004",
@@ -10844,7 +10924,8 @@
     "bank_group": "additional",
     "role": "all",
     "article": 0,
-    "role_track": "shared"
+    "role_track": "shared",
+    "answer": "Нет"
   },
   {
     "id": "NEW-2025-REF-005",
@@ -10867,7 +10948,8 @@
     "bank_group": "additional",
     "role": "all",
     "article": 0,
-    "role_track": "shared"
+    "role_track": "shared",
+    "answer": "Нет"
   },
   {
     "id": "NEW-2025-REF-006",
@@ -10890,7 +10972,8 @@
     "bank_group": "additional",
     "role": "all",
     "article": 0,
-    "role_track": "shared"
+    "role_track": "shared",
+    "answer": "Только в традиционном"
   },
   {
     "id": "NEW-2025-REF-007",
@@ -10913,7 +10996,8 @@
     "bank_group": "additional",
     "role": "all",
     "article": 0,
-    "role_track": "shared"
+    "role_track": "shared",
+    "answer": "Нет"
   },
   {
     "id": "NEW-2025-REF-008",
@@ -10936,7 +11020,8 @@
     "bank_group": "additional",
     "role": "all",
     "article": 0,
-    "role_track": "shared"
+    "role_track": "shared",
+    "answer": "4"
   },
   {
     "id": "NEW-2025-REF-009",
@@ -10959,7 +11044,8 @@
     "bank_group": "additional",
     "role": "all",
     "article": 0,
-    "role_track": "shared"
+    "role_track": "shared",
+    "answer": "3"
   },
   {
     "id": "NEW-2025-REF-010",
@@ -10982,7 +11068,8 @@
     "bank_group": "additional",
     "role": "all",
     "article": 0,
-    "role_track": "shared"
+    "role_track": "shared",
+    "answer": "Только в туловище"
   },
   {
     "id": "NEW-2025-REF-011",
@@ -11005,7 +11092,8 @@
     "bank_group": "additional",
     "role": "all",
     "article": 0,
-    "role_track": "shared"
+    "role_track": "shared",
+    "answer": "Передняя и боковые"
   },
   {
     "id": "NEW-2025-SAFETY-001",
@@ -11038,8 +11126,9 @@
     "audit_status": "CANDIDATE_SOURCE_UNVERIFIED",
     "bank_group": "additional",
     "role": "all",
-    "article": 0,
-    "role_track": "shared"
+    "article": 1,
+    "role_track": "shared",
+    "answer": "Лобную, височную и затылочную части головы"
   },
   {
     "id": "NEW-2025-SAFETY-002",
@@ -11072,8 +11161,9 @@
     "audit_status": "CANDIDATE_SOURCE_UNVERIFIED",
     "bank_group": "additional",
     "role": "all",
-    "article": 0,
-    "role_track": "shared"
+    "article": 1,
+    "role_track": "shared",
+    "answer": "По цвету угла спортсмена"
   },
   {
     "id": "NEW-2025-SAFETY-003",
@@ -11106,8 +11196,9 @@
     "audit_status": "CANDIDATE_SOURCE_UNVERIFIED",
     "bank_group": "additional",
     "role": "all",
-    "article": 0,
-    "role_track": "shared"
+    "article": 1,
+    "role_track": "shared",
+    "answer": "Одну пятую"
   },
   {
     "id": "NEW-2025-SAFETY-004",
@@ -11140,8 +11231,9 @@
     "audit_status": "CANDIDATE_SOURCE_UNVERIFIED",
     "bank_group": "additional",
     "role": "all",
-    "article": 0,
-    "role_track": "second_focus"
+    "article": 1,
+    "role_track": "second_focus",
+    "answer": "Никакие: щитки должны быть в форме чулок"
   },
   {
     "id": "NEW-2025-SAFETY-005",
@@ -11174,8 +11266,9 @@
     "audit_status": "CANDIDATE_SOURCE_UNVERIFIED",
     "bank_group": "additional",
     "role": "all",
-    "article": 0,
-    "role_track": "shared"
+    "article": 1,
+    "role_track": "shared",
+    "answer": "Голень и стопа до основания пальцев"
   },
   {
     "id": "NEW-2025-SAFETY-006",
@@ -11208,8 +11301,9 @@
     "audit_status": "CANDIDATE_SOURCE_UNVERIFIED",
     "bank_group": "additional",
     "role": "all",
-    "article": 0,
-    "role_track": "shared"
+    "article": 1,
+    "role_track": "shared",
+    "answer": "10 мм"
   },
   {
     "id": "NEW-2025-SAFETY-007",
@@ -11242,8 +11336,9 @@
     "audit_status": "CANDIDATE_SOURCE_UNVERIFIED",
     "bank_group": "additional",
     "role": "all",
-    "article": 0,
-    "role_track": "shared"
+    "article": 1,
+    "role_track": "shared",
+    "answer": "Синий"
   },
   {
     "id": "NEW-2025-SAFETY-008",
@@ -11276,8 +11371,9 @@
     "audit_status": "CANDIDATE_SOURCE_UNVERIFIED",
     "bank_group": "additional",
     "role": "all",
-    "article": 0,
-    "role_track": "shared"
+    "article": 2,
+    "role_track": "shared",
+    "answer": "В календарный год проведения соревнований"
   },
   {
     "id": "NEW-2025-SAFETY-009",
@@ -11310,8 +11406,9 @@
     "audit_status": "CANDIDATE_SOURCE_UNVERIFIED",
     "bank_group": "additional",
     "role": "all",
-    "article": 0,
-    "role_track": "shared"
+    "article": 2,
+    "role_track": "shared",
+    "answer": "Разрешена только одна весовая категория"
   },
   {
     "id": "NEW-2025-SAFETY-010",
@@ -11344,8 +11441,9 @@
     "audit_status": "CANDIDATE_SOURCE_UNVERIFIED",
     "bank_group": "additional",
     "role": "all",
-    "article": 0,
-    "role_track": "shared"
+    "article": 2,
+    "role_track": "shared",
+    "answer": "В шортах и рашгарде"
   },
   {
     "id": "NEW-2025-SAFETY-011",
@@ -11378,8 +11476,9 @@
     "audit_status": "CANDIDATE_SOURCE_UNVERIFIED",
     "bank_group": "additional",
     "role": "all",
-    "article": 0,
-    "role_track": "shared"
+    "article": 2,
+    "role_track": "shared",
+    "answer": "14–15 и 16–17 лет"
   },
   {
     "id": "NEW-2025-SAFETY-012",
@@ -11412,7 +11511,8 @@
     "audit_status": "CANDIDATE_SOURCE_UNVERIFIED",
     "bank_group": "additional",
     "role": "all",
-    "article": 0,
-    "role_track": "shared"
+    "article": 1,
+    "role_track": "shared",
+    "answer": "В классическом"
   }
 ]
