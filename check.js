@@ -19,8 +19,8 @@ for (; embeddedEnd < html.length; embeddedEnd++) {
 }
 if (depth !== 0) throw new Error('Embedded bank JSON is incomplete');
 const embeddedBank = JSON.parse(html.slice(embeddedStart, embeddedEnd));
-const rules = JSON.parse(fs.readFileSync(path.join(root, 'rules/rulebook.json'), 'utf8'));
-const secondantCurriculum = JSON.parse(fs.readFileSync(path.join(root, 'rules/secondant_curriculum.json'), 'utf8'));
+const rules = JSON.parse(fs.readFileSync(path.join(root, 'rulebook.json'), 'utf8'));
+const secondantCurriculum = JSON.parse(fs.readFileSync(path.join(root, 'secondant_curriculum.json'), 'utf8'));
 const errors = [];
 const ids = new Set();
 for (const q of bank) {
@@ -32,6 +32,7 @@ for (const q of bank) {
 }
 if (bank.length !== 390) errors.push(`expected 390 questions, found ${bank.length}`);
 if (JSON.stringify(bank) !== JSON.stringify(embeddedBank)) errors.push('questions.json differs from the embedded application bank');
+if (rules.tables?.length !== 2 || rules.tables.some(t => !t.groups?.length || !t.pdf_pages?.length)) errors.push('official weight tables or PDF page links are missing');
 if (!fs.existsSync(path.join(root, rules.official_pdf))) errors.push('bundled official PDF is missing');
 const partI=rules.parts.find(p=>p.part==='I'), partIII=rules.parts.find(p=>p.part==='III');
 if (!partI || partI.articles.length!==10 || !partIII || partIII.articles.length!==37) errors.push('rulebook must contain Part I and Part III articles 1–37');
@@ -40,14 +41,15 @@ for (const lesson of secondantCurriculum.sections.flatMap(x=>x.lessons)) {
   for (const ref of lesson.refs) if (!rules.parts.find(p=>p.part===ref.part)?.articles.some(a=>a.article===ref.article)) errors.push('lesson '+lesson.num+': rule reference '+ref.part+'-'+ref.article+' is missing');
   for (const field of ['explanation','role_action','situations','mistakes','self_check']) if (!lesson[field]) errors.push('lesson '+lesson.num+': missing '+field);
 }
-for (const file of ['rules/rulebook.json','rules/secondant_curriculum.json','rules/official_rules_2025.pdf','sw.js']) if (!fs.existsSync(path.join(root,file))) errors.push('offline asset missing: '+file);
+for (const file of ['rulebook.json','secondant_curriculum.json','official_rules_2025.pdf','sw.js']) if (!fs.existsSync(path.join(root,file))) errors.push('offline asset missing: '+file);
+if (!html.includes('ПРАВИЛА СОРЕВНОВАНИЙ') || !html.includes('Электронная версия для изучения и поиска. Для проверки точной формулировки откройте официальный документ')) errors.push('rule-source labels or disclaimer are missing');
 if (!html.includes("p==='handbook'") || !html.includes('pankration_lessons_progress_v2_')) errors.push('shared handbook or role-separated progress wiring is missing');
 if (sections.length !== 10 || lessons.length !== 29) errors.push(`expected 10 sections/29 lessons, found ${sections.length}/${lessons.length}`);
 for (const lesson of lessons) {
   if (!lesson.body || !lesson.source || !lesson.source_url || !lesson.body.includes('Практический пример') || !lesson.body.includes('Типичная ошибка')) errors.push(`${lesson.num}: lesson fields or teaching blocks missing`);
   if (!lesson.source_url?.startsWith('https://ruspankration.ru/files/Pravila_pankration_2025.pdf')) errors.push(`${lesson.num}: source is not official rules PDF`);
 }
-for (const contract of ['PANKRATION REFEREE 2.0', 'РЕФЕРИ', 'СЕКУНДАНТ', '10 вопросов', '10 минут', 'минимум 9']) {
+for (const contract of ['PANKRATION REFEREE', 'НАЧАТЬ ЭКЗАМЕН', 'ВНИМАНИЕ! УСЛОВИЯ ЭКЗАМЕНА', 'exam-timer', 'РЕФЕРИ', 'СЕКУНДАНТ', '10 вопросов', '10 минут', 'минимум 9']) {
   if (!html.includes(contract)) errors.push(`product contract missing in HTML: ${contract}`);
 }
 
