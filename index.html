@@ -24,8 +24,8 @@ let RULEBOOK=null,SECONDANT_CURRICULUM=null,ruleReturn=null;
 async function loadLearningBundle(){
  if(RULEBOOK&&SECONDANT_CURRICULUM)return;
  const pair=await Promise.all([
-  fetch('rules/rulebook.json').then(r=>{if(!r.ok)throw Error('rules unavailable');return r.json()}),
-  fetch('rules/secondant_curriculum.json').then(r=>{if(!r.ok)throw Error('curriculum unavailable');return r.json()})
+  fetch('rulebook.json').then(r=>{if(!r.ok)throw Error('rules unavailable');return r.json()}),
+  fetch('secondant_curriculum.json').then(r=>{if(!r.ok)throw Error('curriculum unavailable');return r.json()})
  ]);
  RULEBOOK=pair[0];SECONDANT_CURRICULUM=pair[1]
 }
@@ -82,7 +82,7 @@ async function renderHandbook(){
  try{await loadLearningBundle()}catch(e){wrap('Полные правила соревнований','<div class="card">Справочник пока недоступен. Подключитесь к сети, чтобы загрузить его.</div>');return}
  ruleReturn=null;
  let parts=RULEBOOK.parts;
- wrap('Полные правила соревнований','<div class="card"><h2>Общий первоисточник для рефери и секундантов</h2><p>'+E(RULEBOOK.document)+' · '+E(RULEBOOK.edition)+'</p><p>Включены общие положения (часть I) и правила панкратиона (часть III, статьи 1–37). Профессиональная глава и правила других дисциплин в курс панкратиона не включены.</p><p>Поисковый текст взят из консолидированной публикации правового справочника и ещё не сверен пословно с редакцией PDF 2025 года. Для нормативного решения используйте официальный PDF.</p><a class="primary" href="rules/official_rules_2025.pdf" target="_blank" rel="noopener">Открыть официальный PDF ↗</a></div><label class="card search-row">Поиск по тексту или номеру статьи<input id="rule-search" type="search" placeholder="Например: протест или статья 37" oninput="searchRules(this.value)"></label><div id="rule-results"><h3>Оглавление</h3>'+parts.map(p=>'<div class="card"><h3>Часть '+E(p.part)+'. '+E(p.title)+'</h3>'+p.articles.map(a=>'<button class="tile" onclick="openArticle(\''+E(p.part)+'\','+a.article+')">Статья '+a.article+'. '+E(a.title)+' →</button>').join('')+'</div>').join('')+'</div>')
+ wrap('Полные правила соревнований','<div class="card"><h2>Общий первоисточник для рефери и секундантов</h2><p>'+E(RULEBOOK.document)+' · '+E(RULEBOOK.edition)+'</p><p>Включены общие положения (часть I) и правила панкратиона (часть III, статьи 1–37). Профессиональная глава и правила других дисциплин в курс панкратиона не включены.</p><p>Поисковый текст взят из консолидированной публикации правового справочника и ещё не сверен пословно с редакцией PDF 2025 года. Для нормативного решения используйте официальный PDF.</p><a class="primary" href="official_rules_2025.pdf" target="_blank" rel="noopener">Открыть официальный PDF ↗</a></div><label class="card search-row">Поиск по тексту или номеру статьи<input id="rule-search" type="search" placeholder="Например: протест или статья 37" oninput="searchRules(this.value)"></label><div id="rule-results"><h3>Оглавление</h3>'+parts.map(p=>'<div class="card"><h3>Часть '+E(p.part)+'. '+E(p.title)+'</h3>'+p.articles.map(a=>'<button class="tile" onclick="openArticle(\''+E(p.part)+'\','+a.article+')">Статья '+a.article+'. '+E(a.title)+' →</button>').join('')+'</div>').join('')+'</div>')
 }
 function searchRules(q){
  if(!RULEBOOK)return;let box=document.getElementById('rule-results');if(!box)return;let term=String(q||'').trim().toLocaleLowerCase('ru');
@@ -93,7 +93,7 @@ function searchRules(q){
 }
 function openArticle(part,n){
  let a=getArticle({part:part,article:n});if(!a)return;
- wrap('Часть '+part+', статья '+n,'<div class="official-rule"><div class="official-label">ТРАНСКРИПЦИЯ ДЛЯ ПОИСКА · '+E(RULEBOOK.document)+' · '+E(RULEBOOK.edition)+'</div><h2>'+E(a.title)+'</h2><pre>'+E(a.text)+'</pre><p><a href="rules/official_rules_2025.pdf#page='+(a.pdf_page||1)+'" target="_blank" rel="noopener">Открыть первоисточник на странице правила ↗</a></p></div>'+(ruleReturn?'<button class="primary" onclick="openLesson('+ruleReturn.i+','+ruleReturn.j+')">← Вернуться к уроку</button>':'')+'<button class="tile" onclick="go(\'handbook\')">К оглавлению →</button>','handbook')
+ wrap('Часть '+part+', статья '+n,'<div class="official-rule"><div class="official-label">ТРАНСКРИПЦИЯ ДЛЯ ПОИСКА · '+E(RULEBOOK.document)+' · '+E(RULEBOOK.edition)+'</div><h2>'+E(a.title)+'</h2><pre>'+E(a.text)+'</pre><p><a href="official_rules_2025.pdf#page='+(a.pdf_page||1)+'" target="_blank" rel="noopener">Открыть первоисточник на странице правила ↗</a></p></div>'+(ruleReturn?'<button class="primary" onclick="openLesson('+ruleReturn.i+','+ruleReturn.j+')">← Вернуться к уроку</button>':'')+'<button class="tile" onclick="go(\'handbook\')">К оглавлению →</button>','handbook')
 }
 
 if(typeof navigator!=='undefined'&&'serviceWorker' in navigator){window.addEventListener('load',()=>navigator.serviceWorker.register('./sw.js').catch(()=>{}))}
