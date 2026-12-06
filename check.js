@@ -19,6 +19,8 @@ for (; embeddedEnd < html.length; embeddedEnd++) {
 }
 if (depth !== 0) throw new Error('Embedded bank JSON is incomplete');
 const embeddedBank = JSON.parse(html.slice(embeddedStart, embeddedEnd));
+const rules = JSON.parse(fs.readFileSync(path.join(root, 'rules/rulebook.json'), 'utf8'));
+const secondantCurriculum = JSON.parse(fs.readFileSync(path.join(root, 'rules/secondant_curriculum.json'), 'utf8'));
 const errors = [];
 const ids = new Set();
 for (const q of bank) {
@@ -30,6 +32,16 @@ for (const q of bank) {
 }
 if (bank.length !== 390) errors.push(`expected 390 questions, found ${bank.length}`);
 if (JSON.stringify(bank) !== JSON.stringify(embeddedBank)) errors.push('questions.json differs from the embedded application bank');
+if (!fs.existsSync(path.join(root, rules.official_pdf))) errors.push('bundled official PDF is missing');
+const partI=rules.parts.find(p=>p.part==='I'), partIII=rules.parts.find(p=>p.part==='III');
+if (!partI || partI.articles.length!==10 || !partIII || partIII.articles.length!==37) errors.push('rulebook must contain Part I and Part III articles 1–37');
+if (secondantCurriculum.sections.length!==10 || secondantCurriculum.sections.reduce((n,x)=>n+x.lessons.length,0)!==20) errors.push('secondant curriculum must contain 10 sections and 20 lessons');
+for (const lesson of secondantCurriculum.sections.flatMap(x=>x.lessons)) {
+  for (const ref of lesson.refs) if (!rules.parts.find(p=>p.part===ref.part)?.articles.some(a=>a.article===ref.article)) errors.push('lesson '+lesson.num+': rule reference '+ref.part+'-'+ref.article+' is missing');
+  for (const field of ['explanation','role_action','situations','mistakes','self_check']) if (!lesson[field]) errors.push('lesson '+lesson.num+': missing '+field);
+}
+for (const file of ['rules/rulebook.json','rules/secondant_curriculum.json','rules/official_rules_2025.pdf','sw.js']) if (!fs.existsSync(path.join(root,file))) errors.push('offline asset missing: '+file);
+if (!html.includes("p==='handbook'") || !html.includes('pankration_lessons_progress_v2_')) errors.push('shared handbook or role-separated progress wiring is missing');
 if (sections.length !== 10 || lessons.length !== 29) errors.push(`expected 10 sections/29 lessons, found ${sections.length}/${lessons.length}`);
 for (const lesson of lessons) {
   if (!lesson.body || !lesson.source || !lesson.source_url || !lesson.body.includes('Практический пример') || !lesson.body.includes('Типичная ошибка')) errors.push(`${lesson.num}: lesson fields or teaching blocks missing`);
@@ -51,6 +63,12 @@ const sandbox = {
 };
 vm.runInNewContext(html.match(/<script>([\s\S]*?)<\/script>/g).at(-1).slice(8,-9), sandbox);
 const evalApp = code => vm.runInNewContext(code, sandbox);
+evalApp('RULEBOOK='+JSON.stringify(rules));
+for (const lesson of lessons) {
+  const refs=evalApp('refsForLesson('+JSON.stringify(lesson)+')');
+  if (!refs.length || refs.some(ref=>!rules.parts.find(p=>p.part===ref.part)?.articles.some(a=>a.article===ref.article))) errors.push('lesson '+lesson.num+': no valid official article link');
+}
+
 evalApp("selectRole('referee'); begin('exam')");
 let firstExam = evalApp("({n:s.questions.length, seconds:(s.deadline-Date.now())/1000})");
 if (firstExam.n !== 10 || firstExam.seconds > 600 || firstExam.seconds < 599) errors.push('exam length or duration is incorrect');
@@ -70,9 +88,21 @@ const secondSandbox = {
 };
 vm.runInNewContext(html.match(/<script>([\s\S]*?)<\/script>/g).at(-1).slice(8,-9), secondSandbox);
 const sec = code => vm.runInNewContext(code, secondSandbox);
+const progressSandbox={
+ console,Date,Math,JSON,Set,Map,document:{getElementById:id=>id==='app'?{innerHTML:''}:null},window:{addEventListener(){}},
+ localStorage:{data:new Map(),getItem(k){return this.data.get(k)||null},setItem(k,v){this.data.set(k,v)}},
+ setInterval:()=>1,clearInterval(){}
+};
+vm.runInNewContext(html.match(/<script>([\s\S]*?)<\/script>/g).at(-1).slice(8,-9),progressSandbox);
+const progressEval=code=>vm.runInNewContext(code,progressSandbox);
+progressEval("selectRole('referee'); localStorage.setItem('pankration_lessons_progress_v1',JSON.stringify({'0-0':true}))");
+if (!progressEval("learningProgress()['0-0']")) errors.push('legacy referee progress was not preserved');
+progressEval("selectRole('second')");
+if (progressEval('Object.keys(learningProgress()).length')!==0) errors.push('role progress is not isolated');
+
 sec("selectRole('second'); begin('exam')");
 const split = sec("({focus:s.questions.filter(q=>q.role_track==='second_focus').length,shared:s.questions.filter(q=>q.role_track==='shared').length,total:s.questions.length})");
 if(split.total!==10 || split.focus!==7 || split.shared!==3) errors.push(`secondant exam split incorrect: ${JSON.stringify(split)}`);
 
 if (errors.length) { console.error(errors.join('\n')); process.exit(1); }
-console.log(JSON.stringify({questions:bank.length,lessons:lessons.length,sections:sections.length,embeddedBankInSync:true,exam:firstExam,recovery,secondantExam:split,ui:'manual desktop/mobile browser verification unavailable in local runtime'},null,2));
+console.log(JSON.stringify({questions:bank.length,lessons:lessons.length,sections:sections.length,embeddedBankInSync:true,exam:firstExam,recovery,secondantExam:split,rulebook:{partI:partI.articles.length,partIII:partIII.articles.length},secondantCurriculum:{sections:secondantCurriculum.sections.length,lessons:secondantCurriculum.sections.reduce((n,x)=>n+x.lessons.length,0)},offlineAssets:true,ui:'desktop/mobile browser launch failed: system chromium executable missing'},null,2));
