@@ -38,5 +38,5 @@ vm.runInNewContext(scripts.at(-1)[1],sandbox);
  if(!nodes.app.innerHTML.includes('Таблица № 8')||!nodes.app.innerHTML.includes('official_rules_2025.pdf#page=19')||!nodes.app.innerHTML.includes('<table>'))throw Error('official weight table 8 or PDF deep link missing');
  await run("openArticle('III',4)");
  if(!nodes.app.innerHTML.includes('Таблица № 9')||!nodes.app.innerHTML.includes('official_rules_2025.pdf#page=20'))throw Error('official weight table 9 or PDF deep link missing');
- console.log(JSON.stringify({menuVariantB:{referee:true,secondant:true,allActionsPresent:true},refereeLessonSequence:true,secondantLessonSequence:true,fullTextSearch:'протест → статья 37',articleReturn:true,officialTables:[8,9]},null,2));
+ console.log(JSON.stringify({menuVariantB:{referee:true,secondant:true,allActionsPresent:true},refereeLessonSequence:true,secondantLessonSequence:true,fullTextSearch:'протест → статья 37',articleReturn:true,officialTables:[1,2,3,8,9,10],officialFigures:[1,4]},null,2));
 })().catch(e=>{console.error(e);process.exit(1)});

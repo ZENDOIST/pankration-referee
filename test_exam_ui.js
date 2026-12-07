@@ -1,11 +1,11 @@
 const fs=require('node:fs'),vm=require('node:vm');
-const html=fs.readFileSync('index.html','utf8');let now=1700000000000,interval;
+const html=fs.readFileSync('index.html','utf8');const rules=JSON.parse(fs.readFileSync('rulebook.json','utf8'));let now=1700000000000,interval;
 class FakeDate extends Date{static now(){return now}}
 const app={innerHTML:''};const timeNode={textContent:'',urgent:false,classList:{toggle(name,on){timeNode.urgent=name==='urgent'&&on}}};const sandbox={console,Date:FakeDate,Math,JSON,Set,Map,Promise,
  document:{getElementById:id=>id==='app'?app:id==='time'?timeNode:null},window:{addEventListener(){}},navigator:{},
  localStorage:{m:new Map(),getItem(k){return this.m.get(k)||null},setItem(k,v){this.m.set(k,v)}},
  setInterval:f=>(interval=f,1),clearInterval(){}};
-const script=[...html.matchAll(/<script>([\s\S]*?)<\/script>/g)].at(-1)[1];vm.runInNewContext(script,sandbox);
+const script=[...html.matchAll(/<script>([\s\S]*?)<\/script>/g)].at(-1)[1];vm.runInNewContext(script,sandbox);vm.runInNewContext('RULEBOOK='+JSON.stringify(rules),sandbox);
 const run=code=>vm.runInNewContext(code,sandbox);
 run("selectRole('referee'); go('exam')");
 if(!app.innerHTML.includes('ВНИМАНИЕ! УСЛОВИЯ ЭКЗАМЕНА')||app.innerHTML.includes('id="time"')||run('s!==null'))throw Error('Exam warning did not precede the timer');

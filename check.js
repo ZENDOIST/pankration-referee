@@ -32,7 +32,9 @@ for (const q of bank) {
 }
 if (bank.length !== 390) errors.push(`expected 390 questions, found ${bank.length}`);
 if (JSON.stringify(bank) !== JSON.stringify(embeddedBank)) errors.push('questions.json differs from the embedded application bank');
-if (rules.tables?.length !== 2 || rules.tables.some(t => !t.groups?.length || !t.pdf_pages?.length)) errors.push('official weight tables or PDF page links are missing');
+if (rules.tables?.length !== 6 || rules.tables.some(t => !t.pdf_pages?.length || (!t.groups?.length && !t.rows?.length))) errors.push('official tables are missing rows or PDF page links');
+for (const n of [1,2,3,8,9,10]) if (!rules.tables.some(t => t.number === n)) errors.push('official table '+n+' is missing');
+for (const f of rules.figures || []) if (!fs.existsSync(path.join(root,f.image))) errors.push('official figure asset missing: '+f.image);
 if (!fs.existsSync(path.join(root, rules.official_pdf))) errors.push('bundled official PDF is missing');
 const partI=rules.parts.find(p=>p.part==='I'), partIII=rules.parts.find(p=>p.part==='III');
 if (!partI || partI.articles.length!==10 || !partIII || partIII.articles.length!==37) errors.push('rulebook must contain Part I and Part III articles 1–37');
@@ -44,6 +46,10 @@ for (const lesson of secondantCurriculum.sections.flatMap(x=>x.lessons)) {
 for (const file of ['rulebook.json','secondant_curriculum.json','official_rules_2025.pdf','sw.js']) if (!fs.existsSync(path.join(root,file))) errors.push('offline asset missing: '+file);
 if (!html.includes('ПРАВИЛА СОРЕВНОВАНИЙ') || !html.includes('Электронная версия для изучения и поиска. Для проверки точной формулировки откройте официальный документ')) errors.push('rule-source labels or disclaimer are missing');
 if (!html.includes("p==='handbook'") || !html.includes('pankration_lessons_progress_v2_')) errors.push('shared handbook or role-separated progress wiring is missing');
+if (!html.includes('.rule-table-wrap{overflow-x:auto') || !html.includes('.rule-figure img{display:block;max-width:100%')) errors.push('mobile table/image layout rules are missing');
+const sw=fs.readFileSync(path.join(root,'sw.js'),'utf8');
+for(const f of rules.figures||[])if(!sw.includes(f.image))errors.push('service worker does not cache figure '+f.number);
+
 if (sections.length !== 10 || lessons.length !== 29) errors.push(`expected 10 sections/29 lessons, found ${sections.length}/${lessons.length}`);
 for (const lesson of lessons) {
   if (!lesson.body || !lesson.source || !lesson.source_url || !lesson.body.includes('Практический пример') || !lesson.body.includes('Типичная ошибка')) errors.push(`${lesson.num}: lesson fields or teaching blocks missing`);
@@ -66,6 +72,28 @@ const sandbox = {
 vm.runInNewContext(html.match(/<script>([\s\S]*?)<\/script>/g).at(-1).slice(8,-9), sandbox);
 const evalApp = code => vm.runInNewContext(code, sandbox);
 evalApp('RULEBOOK='+JSON.stringify(rules));
+const questionLinkAudit={resolved:0,unresolved:[],invalidLinks:[]};
+for(const q of bank){
+  const ref=evalApp('questionRuleRef('+JSON.stringify(q)+')');
+  const link=evalApp('sourceLink('+JSON.stringify(q)+')');
+  if(ref){questionLinkAudit.resolved++;if(!link.includes(`openArticle('${ref.part}',${ref.article})`)||!link.includes('official_rules_2025.pdf'))questionLinkAudit.invalidLinks.push(q.id)}
+  else questionLinkAudit.unresolved.push(q.id);
+}
+if(questionLinkAudit.resolved+questionLinkAudit.unresolved.length!==bank.length)errors.push('question reference audit did not cover the full bank');
+if(questionLinkAudit.invalidLinks.length)errors.push('question links do not resolve through the shared rule registry');
+for(const t of rules.tables){
+  if(t.rows&&t.rows.some(r=>r.length!==t.headers[0].reduce((n,c)=>n+(c.colspan||1),0)))errors.push('table '+t.number+': inconsistent row width');
+  if(t.pdf_pages.some(n=>!Number.isInteger(n)||n<1||n>66))errors.push('table '+t.number+': PDF page outside bundled document');
+  const article=rules.parts.find(p=>p.part===t.part)?.articles.find(a=>a.article===t.article);
+  const rendered=article?evalApp('renderRuleTables(RULEBOOK.parts.find(p=>p.part==='+JSON.stringify(t.part)+').articles.find(a=>a.article==='+t.article+'))'):'';
+  if(!rendered.includes('<table>')||!rendered.includes('Таблица № '+t.number)||!rendered.includes('official_rules_2025.pdf#page='+t.pdf_pages[0]))errors.push('table '+t.number+': HTML or source-page link did not render');
+}
+for(const f of rules.figures||[]){
+  if(!rules.parts.find(p=>p.part===f.part)?.articles.some(a=>a.article===f.article))errors.push('figure '+f.number+': invalid article binding');
+  const htmlFigure=evalApp('renderRuleFigures(RULEBOOK.parts.find(p=>p.part==='+JSON.stringify(f.part)+').articles.find(a=>a.article==='+f.article+'))');
+  if(!htmlFigure.includes(f.image)||!htmlFigure.includes('official_rules_2025.pdf#page='+f.pdf_page))errors.push('figure '+f.number+': rendering or PDF link failed');
+}
+
 for (const lesson of lessons) {
   const refs=evalApp('refsForLesson('+JSON.stringify(lesson)+')');
   if (!refs.length || refs.some(ref=>!rules.parts.find(p=>p.part===ref.part)?.articles.some(a=>a.article===ref.article))) errors.push('lesson '+lesson.num+': no valid official article link');
@@ -107,4 +135,4 @@ const split = sec("({focus:s.questions.filter(q=>q.role_track==='second_focus').
 if(split.total!==10 || split.focus!==7 || split.shared!==3) errors.push(`secondant exam split incorrect: ${JSON.stringify(split)}`);
 
 if (errors.length) { console.error(errors.join('\n')); process.exit(1); }
-console.log(JSON.stringify({questions:bank.length,lessons:lessons.length,sections:sections.length,embeddedBankInSync:true,exam:firstExam,recovery,secondantExam:split,rulebook:{partI:partI.articles.length,partIII:partIII.articles.length},secondantCurriculum:{sections:secondantCurriculum.sections.length,lessons:secondantCurriculum.sections.reduce((n,x)=>n+x.lessons.length,0)},offlineAssets:true,ui:'desktop/mobile browser launch failed: system chromium executable missing'},null,2));
+console.log(JSON.stringify({questions:bank.length,lessons:lessons.length,sections:sections.length,embeddedBankInSync:true,exam:firstExam,recovery,secondantExam:split,rulebook:{partI:partI.articles.length,partIII:partIII.articles.length},secondantCurriculum:{sections:secondantCurriculum.sections.length,lessons:secondantCurriculum.sections.reduce((n,x)=>n+x.lessons.length,0)},questionLinks:questionLinkAudit,tables:rules.tables.map(t=>({number:t.number,part:t.part,article:t.article,pages:t.pdf_pages})),figures:rules.figures.map(f=>({number:f.number,article:f.article,pdfPage:f.pdf_page,assetPresent:fs.existsSync(path.join(root,f.image))})),offlineAssets:true,ui:'desktop/mobile browser launch failed: system chromium executable missing'},null,2));

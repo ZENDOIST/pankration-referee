@@ -1,0 +1,206 @@
+{
+  "date": "2026-12-07",
+  "baselineCommit": "bcc17d90d82afed13f556d621f359fbe16771b6c",
+  "source": {
+    "file": "official_rules_2025.pdf",
+    "physicalPages": 66,
+    "textExtractablePages": 5,
+    "scanPages": 61,
+    "russianOCRPagesProcessed": 66,
+    "questionEvidenceWithSourcePage": 301,
+    "evidenceTokenOverlap80PercentOrMore": 287,
+    "evidenceTokenOverlap50To79Percent": 14,
+    "evidencePagesMissingForQuote": 12
+  },
+  "questions": {
+    "total": 390,
+    "structurallyValid": 390,
+    "answerIndexOrTextErrors": [],
+    "articleRefsResolvable": 364,
+    "articleRefsMissing": 26,
+    "articleRefsMissingIds": [
+      "NEW-GEN-2025-001",
+      "NEW-GEN-2025-002",
+      "NEW-GEN-2025-003",
+      "NEW-GEN-2025-004",
+      "NEW-GEN-2025-005",
+      "NEW-GEN-2025-006",
+      "NEW-GEN-2025-007",
+      "NEW-GEN-2025-008",
+      "NEW-GEN-2025-009",
+      "NEW-GEN-2025-010",
+      "NEW-GEN-2025-011",
+      "NEW-GEN-2025-012",
+      "NEW-GEN-2025-013",
+      "NEW-GEN-2025-014",
+      "NEW-GEN-2025-015",
+      "NEW-2025-REF-001",
+      "NEW-2025-REF-002",
+      "NEW-2025-REF-003",
+      "NEW-2025-REF-004",
+      "NEW-2025-REF-005",
+      "NEW-2025-REF-006",
+      "NEW-2025-REF-007",
+      "NEW-2025-REF-008",
+      "NEW-2025-REF-009",
+      "NEW-2025-REF-010",
+      "NEW-2025-REF-011"
+    ],
+    "articleNumberMismatches": [],
+    "explanationOrRuleQuotePresent": 349,
+    "missingExplanationOrQuote": 41,
+    "missingExplanationIds": [
+      "V22_01",
+      "V22_02",
+      "V22_03",
+      "V22_04",
+      "V22_06",
+      "V22_07",
+      "V23_01",
+      "V23_02",
+      "V23_05",
+      "V23_06",
+      "NEW29_01",
+      "NEW29_02",
+      "NEW29_03",
+      "NEW29_04",
+      "NEW29_05",
+      "NEW29_06",
+      "NEW29_07",
+      "NEW29_08",
+      "P3-NEW-001",
+      "P3-NEW-002",
+      "P3-NEW-003",
+      "P3-NEW-004",
+      "P3-NEW-005",
+      "P3-NEW-006",
+      "P3-NEW-008",
+      "P3-NEW-009",
+      "P3-NEW-011",
+      "P3-NEW-012",
+      "P3-NEW-013",
+      "NEW-2025-SAFETY-001",
+      "NEW-2025-SAFETY-002",
+      "NEW-2025-SAFETY-003",
+      "NEW-2025-SAFETY-004",
+      "NEW-2025-SAFETY-005",
+      "NEW-2025-SAFETY-006",
+      "NEW-2025-SAFETY-007",
+      "NEW-2025-SAFETY-008",
+      "NEW-2025-SAFETY-009",
+      "NEW-2025-SAFETY-010",
+      "NEW-2025-SAFETY-011",
+      "NEW-2025-SAFETY-012"
+    ]
+  },
+  "lessons": {
+    "refereeSections": 10,
+    "refereeLessons": 29,
+    "secondantSections": 10,
+    "secondantLessons": 20
+  },
+  "rulebook": {
+    "articles": 47,
+    "articlePagesMapped": 47,
+    "articlePageMappingsCorrected": 12,
+    "tables": [
+      {
+        "number": 1,
+        "part": "I",
+        "article": 10,
+        "pdfPages": [
+          12,
+          13
+        ],
+        "rows": 4,
+        "assetBound": true
+      },
+      {
+        "number": 2,
+        "part": "I",
+        "article": 10,
+        "pdfPages": [
+          13
+        ],
+        "rows": 7,
+        "assetBound": true
+      },
+      {
+        "number": 3,
+        "part": "I",
+        "article": 10,
+        "pdfPages": [
+          13,
+          14
+        ],
+        "rows": 10,
+        "assetBound": true
+      },
+      {
+        "number": 8,
+        "part": "III",
+        "article": 3,
+        "pdfPages": [
+          19,
+          20
+        ],
+        "rows": 38,
+        "assetBound": true
+      },
+      {
+        "number": 9,
+        "part": "III",
+        "article": 4,
+        "pdfPages": [
+          20,
+          21
+        ],
+        "rows": 37,
+        "assetBound": true
+      },
+      {
+        "number": 10,
+        "part": "III",
+        "article": 24,
+        "pdfPages": [
+          40,
+          41
+        ],
+        "rows": 13,
+        "assetBound": true
+      }
+    ],
+    "figures": [
+      {
+        "number": 1,
+        "part": "I",
+        "article": 4,
+        "pdfPage": 7,
+        "image": "official_figure_1_mat.png",
+        "present": true,
+        "articleBound": true
+      },
+      {
+        "number": 4,
+        "part": "III",
+        "article": 1,
+        "pdfPage": 18,
+        "image": "official_figure_4_gloves.png",
+        "present": true,
+        "articleBound": true
+      }
+    ]
+  },
+  "technical": {
+    "centralQuestionRuleResolverPresent": true,
+    "responsiveTables": true,
+    "serviceWorkerCachesFigures": true
+  },
+  "completion": {
+    "fullSubstantiveQuestionAudit": false,
+    "fullVerbatimRuleTextAudit": false,
+    "mobileBrowserTest": false,
+    "desktopBrowserTest": false,
+    "readyForPublication": false
+  }
+}
